@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "publishedDate": "2027-01-01",
   "sources": {
     "math": [
@@ -4556,6 +4556,2571 @@
       "entry": null,
       "scope": "Grade 12 • California",
       "extra": []
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.K.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Kindergarten • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.K.1 / RI.K.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Kindergarten • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Kindergarten • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Kindergarten • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Kindergarten • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Kindergarten • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Kindergarten • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Kindergarten • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Kindergarten • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Kindergarten • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 2",
+        "Models",
+        "Students construct, use or revise a model to explain a phenomenon."
+      ],
+      "scope": "Grades K–2",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 1",
+        "Questions and problems",
+        "Students formulate a scientific question or define an engineering problem."
+      ],
+      "scope": "Grades K–2",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 8",
+        "Scientific communication",
+        "Students interpret, evaluate or communicate scientific information."
+      ],
+      "scope": "Grades K–2",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 4",
+        "Data analysis",
+        "Students look for relationships in observations or data and interpret their meaning."
+      ],
+      "scope": "Grades K–2",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 3",
+        "Investigations",
+        "Students plan or carry out an investigation to gather relevant evidence."
+      ],
+      "scope": "Grades K–2",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 7",
+        "Evidence-based arguments",
+        "Students compare claims and defend a conclusion using evidence."
+      ],
+      "scope": "Grades K–2",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 6",
+        "Explanations and solutions",
+        "Students build or revise an explanation using evidence, or propose an engineering solution."
+      ],
+      "scope": "Grades K–2",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.2.3",
+        "Movement concepts",
+        "Students identify ideas connected with how they move."
+      ],
+      "scope": "Grades PreK–2",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.2.4",
+        "Applying movement knowledge",
+        "Students demonstrate what they know about movement skills during activity."
+      ],
+      "scope": "Grades PreK–2",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.1.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 1 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.1.1 / RI.1.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 1 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 1 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 1 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 1 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 1 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 1 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 1 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 1 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 1 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.2.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 2 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.2.1 / RI.2.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 2 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 2 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 2 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 2 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 2 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 2 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 2 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 2 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 2 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.3.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 3 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.3.1 / RI.3.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 3 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 3 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 3 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 3 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 3 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 3 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 3 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 3 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 3 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 2",
+        "Models",
+        "Students construct, use or revise a model to explain a phenomenon."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 1",
+        "Questions and problems",
+        "Students formulate a scientific question or define an engineering problem."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 8",
+        "Scientific communication",
+        "Students interpret, evaluate or communicate scientific information."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 4",
+        "Data analysis",
+        "Students look for relationships in observations or data and interpret their meaning."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 3",
+        "Investigations",
+        "Students plan or carry out an investigation to gather relevant evidence."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 7",
+        "Evidence-based arguments",
+        "Students compare claims and defend a conclusion using evidence."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 6",
+        "Explanations and solutions",
+        "Students build or revise an explanation using evidence, or propose an engineering solution."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.5.4",
+        "Efficient movement",
+        "Students explain the movement concepts behind performing a manipulative skill."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.5.15",
+        "Skill elements",
+        "Students identify the essential parts of performing a movement skill correctly."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.5.5",
+        "Solving movement problems",
+        "Students develop solutions to challenges in games or physical activities."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.5.8",
+        "Fitness goals",
+        "Students set a goal for developing fitness."
+      ],
+      "scope": "Grades 3–5",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.4.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 4 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.4.1 / RI.4.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 4 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 4 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 4 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 4 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 4 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 4 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 4 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 4 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 4 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.5.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 5 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.5.1 / RI.5.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 5 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 5 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 5 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 5 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 5 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 5 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 5 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 5 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 5 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.6.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 6 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.6.1 / RI.6.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 6 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 6 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 6 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 6 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 6 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 6 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 6 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 6 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 6 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 2",
+        "Models",
+        "Students construct, use or revise a model to explain a phenomenon."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 1",
+        "Questions and problems",
+        "Students formulate a scientific question or define an engineering problem."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 8",
+        "Scientific communication",
+        "Students interpret, evaluate or communicate scientific information."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 4",
+        "Data analysis",
+        "Students look for relationships in observations or data and interpret their meaning."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 3",
+        "Investigations",
+        "Students plan or carry out an investigation to gather relevant evidence."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 7",
+        "Evidence-based arguments",
+        "Students compare claims and defend a conclusion using evidence."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 6",
+        "Explanations and solutions",
+        "Students build or revise an explanation using evidence, or propose an engineering solution."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.8.1",
+        "Effective movement",
+        "Students identify effective movement concepts in changing environments."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.8.18",
+        "Analyzing performance",
+        "Students identify essential skill elements to examine performance."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.8.7",
+        "Solving movement problems",
+        "Students use problem-solving skills in physical activities or games."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.8.10",
+        "Monitoring activity goals",
+        "Students select and track a physical activity goal using a fitness assessment they choose."
+      ],
+      "scope": "Grades 6–8",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.7.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 7 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.7.1 / RI.7.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 7 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 7 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 7 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 7 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 7 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 7 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 7 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 7 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 7 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.8.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 8 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.8.1 / RI.8.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 8 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 8 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 8 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 8 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 8 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 8 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 8 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 8 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 8 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.9-10.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 9 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.9-10.1 / RI.9-10.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 9 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 9 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 9 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 9 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 9 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 9 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 9 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 9 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 9 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 2",
+        "Models",
+        "Students construct, use or revise a model to explain a phenomenon."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 1",
+        "Questions and problems",
+        "Students formulate a scientific question or define an engineering problem."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 8",
+        "Scientific communication",
+        "Students interpret, evaluate or communicate scientific information."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 4",
+        "Data analysis",
+        "Students look for relationships in observations or data and interpret their meaning."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 3",
+        "Investigations",
+        "Students plan or carry out an investigation to gather relevant evidence."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 7",
+        "Evidence-based arguments",
+        "Students compare claims and defend a conclusion using evidence."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "science",
+      "entry": [
+        "SEP 6",
+        "Explanations and solutions",
+        "Students build or revise an explanation using evidence, or propose an engineering solution."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California science framework",
+          "https://www.cde.ca.gov/CI/sc/cf/"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.12.1",
+        "Lifetime activity tactics",
+        "Students demonstrate knowledge of strategies in lifetime sports or activities."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.12.13",
+        "Improving performance",
+        "Students use movement principles to examine and improve a chosen skill."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pe",
+      "entry": [
+        "2.12.6",
+        "Planning skill improvement",
+        "Students set a skill goal and develop a practice plan."
+      ],
+      "scope": "Grades 9–12",
+      "extra": [
+        [
+          "California PE content standards",
+          "https://www.cde.ca.gov/be/st/ss/documents/pestandards.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.9-10.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 10 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.9-10.1 / RI.9-10.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 10 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 10 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 10 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 10 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 10 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 10 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 10 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 10 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 10 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.11-12.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 11 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.11-12.1 / RI.11-12.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 11 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 11 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 11 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 11 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 11 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 11 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 11 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 11 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 11 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "SL.11-12.1",
+        "Collaborative discussion",
+        "Students participate in a discussion, listen and contribute ideas at the selected grade’s level."
+      ],
+      "scope": "Grade 12 • speaking and listening",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "ela",
+      "entry": [
+        "RL.11-12.1 / RI.11-12.1",
+        "Understanding a text",
+        "Students ask or answer questions about a literary or informational text and ground their understanding in the text at the selected grade’s level."
+      ],
+      "scope": "Grade 12 • reading",
+      "extra": [
+        [
+          "California ELA standards",
+          "https://www2.cde.ca.gov/cacs/ela"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP7",
+        "Recognizing structure",
+        "Students notice mathematical relationships and use them to make progress."
+      ],
+      "scope": "Grade 12 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP1",
+        "Problem solving and persistence",
+        "Students interpret a mathematical problem, try an approach and monitor whether it works."
+      ],
+      "scope": "Grade 12 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP6",
+        "Precision",
+        "Students clarify mathematical language, notation, units or calculations."
+      ],
+      "scope": "Grade 12 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP2",
+        "Reasoning with quantities",
+        "Students connect quantities, symbols and the situation they represent."
+      ],
+      "scope": "Grade 12 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP5",
+        "Choosing tools",
+        "Students decide which mathematical tools will help and explain their choices."
+      ],
+      "scope": "Grade 12 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP4",
+        "Mathematical modeling",
+        "Students represent a real situation mathematically and interpret their result."
+      ],
+      "scope": "Grade 12 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP3",
+        "Mathematical arguments",
+        "Students explain their reasoning or evaluate a mathematical argument."
+      ],
+      "scope": "Grade 12 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
+    },
+    {
+      "key": "math",
+      "entry": [
+        "MP8",
+        "Repeated reasoning",
+        "Students recognize repeated calculations or patterns and develop a general method."
+      ],
+      "scope": "Grade 12 • K–12 practices",
+      "extra": [
+        [
+          "California mathematics standards",
+          "https://www2.cde.ca.gov/cacs/math"
+        ]
+      ]
     }
   ],
   "profiles": {
@@ -5702,51 +8267,51 @@
       "TK|English Language Development|13": 10,
       "TK|English Language Development|14": 10,
       "TK|English Language Development|15": 10,
-      "Kindergarten|English Language Arts|01": 11,
-      "Kindergarten|English Language Arts|02": 11,
-      "Kindergarten|English Language Arts|03": 11,
-      "Kindergarten|English Language Arts|04": 11,
-      "Kindergarten|English Language Arts|05": 12,
-      "Kindergarten|English Language Arts|06": 11,
-      "Kindergarten|English Language Arts|07": 11,
-      "Kindergarten|English Language Arts|08": 11,
-      "Kindergarten|English Language Arts|09": 12,
-      "Kindergarten|English Language Arts|10": 12,
-      "Kindergarten|English Language Arts|11": 11,
-      "Kindergarten|English Language Arts|12": 12,
-      "Kindergarten|English Language Arts|13": 11,
-      "Kindergarten|English Language Arts|14": 11,
-      "Kindergarten|English Language Arts|15": 11,
-      "Kindergarten|Mathematics|01": 13,
-      "Kindergarten|Mathematics|02": 14,
-      "Kindergarten|Mathematics|03": 13,
-      "Kindergarten|Mathematics|04": 15,
-      "Kindergarten|Mathematics|05": 16,
-      "Kindergarten|Mathematics|06": 14,
-      "Kindergarten|Mathematics|07": 17,
-      "Kindergarten|Mathematics|08": 18,
-      "Kindergarten|Mathematics|09": 19,
-      "Kindergarten|Mathematics|10": 19,
-      "Kindergarten|Mathematics|11": 20,
-      "Kindergarten|Mathematics|12": 18,
-      "Kindergarten|Mathematics|13": 14,
-      "Kindergarten|Mathematics|14": 17,
-      "Kindergarten|Mathematics|15": 19,
-      "Kindergarten|Science|01": 21,
-      "Kindergarten|Science|02": 22,
-      "Kindergarten|Science|03": 23,
-      "Kindergarten|Science|04": 23,
-      "Kindergarten|Science|05": 24,
-      "Kindergarten|Science|06": 25,
-      "Kindergarten|Science|07": 25,
-      "Kindergarten|Science|08": 21,
-      "Kindergarten|Science|09": 24,
-      "Kindergarten|Science|10": 26,
-      "Kindergarten|Science|11": 27,
-      "Kindergarten|Science|12": 27,
-      "Kindergarten|Science|13": 25,
-      "Kindergarten|Science|14": 25,
-      "Kindergarten|Science|15": 26,
+      "Kindergarten|English Language Arts|01": 425,
+      "Kindergarten|English Language Arts|02": 425,
+      "Kindergarten|English Language Arts|03": 425,
+      "Kindergarten|English Language Arts|04": 425,
+      "Kindergarten|English Language Arts|05": 426,
+      "Kindergarten|English Language Arts|06": 425,
+      "Kindergarten|English Language Arts|07": 425,
+      "Kindergarten|English Language Arts|08": 425,
+      "Kindergarten|English Language Arts|09": 426,
+      "Kindergarten|English Language Arts|10": 426,
+      "Kindergarten|English Language Arts|11": 425,
+      "Kindergarten|English Language Arts|12": 426,
+      "Kindergarten|English Language Arts|13": 425,
+      "Kindergarten|English Language Arts|14": 425,
+      "Kindergarten|English Language Arts|15": 425,
+      "Kindergarten|Mathematics|01": 427,
+      "Kindergarten|Mathematics|02": 428,
+      "Kindergarten|Mathematics|03": 427,
+      "Kindergarten|Mathematics|04": 429,
+      "Kindergarten|Mathematics|05": 430,
+      "Kindergarten|Mathematics|06": 428,
+      "Kindergarten|Mathematics|07": 431,
+      "Kindergarten|Mathematics|08": 432,
+      "Kindergarten|Mathematics|09": 433,
+      "Kindergarten|Mathematics|10": 433,
+      "Kindergarten|Mathematics|11": 434,
+      "Kindergarten|Mathematics|12": 432,
+      "Kindergarten|Mathematics|13": 428,
+      "Kindergarten|Mathematics|14": 431,
+      "Kindergarten|Mathematics|15": 433,
+      "Kindergarten|Science|01": 435,
+      "Kindergarten|Science|02": 436,
+      "Kindergarten|Science|03": 437,
+      "Kindergarten|Science|04": 437,
+      "Kindergarten|Science|05": 438,
+      "Kindergarten|Science|06": 439,
+      "Kindergarten|Science|07": 439,
+      "Kindergarten|Science|08": 435,
+      "Kindergarten|Science|09": 438,
+      "Kindergarten|Science|10": 440,
+      "Kindergarten|Science|11": 441,
+      "Kindergarten|Science|12": 441,
+      "Kindergarten|Science|13": 439,
+      "Kindergarten|Science|14": 439,
+      "Kindergarten|Science|15": 440,
       "Kindergarten|History/Social Studies|01": 28,
       "Kindergarten|History/Social Studies|02": 29,
       "Kindergarten|History/Social Studies|03": 28,
@@ -5777,21 +8342,21 @@
       "Kindergarten|Computers & Technology|13": 41,
       "Kindergarten|Computers & Technology|14": 43,
       "Kindergarten|Computers & Technology|15": 39,
-      "Kindergarten|Physical Education|01": 45,
-      "Kindergarten|Physical Education|02": 45,
-      "Kindergarten|Physical Education|03": 45,
-      "Kindergarten|Physical Education|04": 45,
-      "Kindergarten|Physical Education|05": 46,
-      "Kindergarten|Physical Education|06": 46,
-      "Kindergarten|Physical Education|07": 46,
-      "Kindergarten|Physical Education|08": 45,
-      "Kindergarten|Physical Education|09": 46,
-      "Kindergarten|Physical Education|10": 46,
-      "Kindergarten|Physical Education|11": 46,
-      "Kindergarten|Physical Education|12": 46,
-      "Kindergarten|Physical Education|13": 46,
-      "Kindergarten|Physical Education|14": 46,
-      "Kindergarten|Physical Education|15": 46,
+      "Kindergarten|Physical Education|01": 442,
+      "Kindergarten|Physical Education|02": 442,
+      "Kindergarten|Physical Education|03": 442,
+      "Kindergarten|Physical Education|04": 442,
+      "Kindergarten|Physical Education|05": 443,
+      "Kindergarten|Physical Education|06": 443,
+      "Kindergarten|Physical Education|07": 443,
+      "Kindergarten|Physical Education|08": 442,
+      "Kindergarten|Physical Education|09": 443,
+      "Kindergarten|Physical Education|10": 443,
+      "Kindergarten|Physical Education|11": 443,
+      "Kindergarten|Physical Education|12": 443,
+      "Kindergarten|Physical Education|13": 443,
+      "Kindergarten|Physical Education|14": 443,
+      "Kindergarten|Physical Education|15": 443,
       "Kindergarten|Visual and Performing Arts|01": 47,
       "Kindergarten|Visual and Performing Arts|02": 47,
       "Kindergarten|Visual and Performing Arts|03": 47,
@@ -5852,51 +8417,51 @@
       "Kindergarten|English Language Development|13": 50,
       "Kindergarten|English Language Development|14": 50,
       "Kindergarten|English Language Development|15": 50,
-      "Grade 1|English Language Arts|01": 51,
-      "Grade 1|English Language Arts|02": 51,
-      "Grade 1|English Language Arts|03": 51,
-      "Grade 1|English Language Arts|04": 51,
-      "Grade 1|English Language Arts|05": 52,
-      "Grade 1|English Language Arts|06": 51,
-      "Grade 1|English Language Arts|07": 51,
-      "Grade 1|English Language Arts|08": 51,
-      "Grade 1|English Language Arts|09": 52,
-      "Grade 1|English Language Arts|10": 52,
-      "Grade 1|English Language Arts|11": 51,
-      "Grade 1|English Language Arts|12": 52,
-      "Grade 1|English Language Arts|13": 51,
-      "Grade 1|English Language Arts|14": 51,
-      "Grade 1|English Language Arts|15": 51,
-      "Grade 1|Mathematics|01": 53,
-      "Grade 1|Mathematics|02": 54,
-      "Grade 1|Mathematics|03": 53,
-      "Grade 1|Mathematics|04": 55,
-      "Grade 1|Mathematics|05": 56,
-      "Grade 1|Mathematics|06": 54,
-      "Grade 1|Mathematics|07": 57,
-      "Grade 1|Mathematics|08": 58,
-      "Grade 1|Mathematics|09": 59,
-      "Grade 1|Mathematics|10": 59,
-      "Grade 1|Mathematics|11": 60,
-      "Grade 1|Mathematics|12": 58,
-      "Grade 1|Mathematics|13": 54,
-      "Grade 1|Mathematics|14": 57,
-      "Grade 1|Mathematics|15": 59,
-      "Grade 1|Science|01": 21,
-      "Grade 1|Science|02": 22,
-      "Grade 1|Science|03": 23,
-      "Grade 1|Science|04": 23,
-      "Grade 1|Science|05": 24,
-      "Grade 1|Science|06": 25,
-      "Grade 1|Science|07": 25,
-      "Grade 1|Science|08": 21,
-      "Grade 1|Science|09": 24,
-      "Grade 1|Science|10": 26,
-      "Grade 1|Science|11": 27,
-      "Grade 1|Science|12": 27,
-      "Grade 1|Science|13": 25,
-      "Grade 1|Science|14": 25,
-      "Grade 1|Science|15": 26,
+      "Grade 1|English Language Arts|01": 444,
+      "Grade 1|English Language Arts|02": 444,
+      "Grade 1|English Language Arts|03": 444,
+      "Grade 1|English Language Arts|04": 444,
+      "Grade 1|English Language Arts|05": 445,
+      "Grade 1|English Language Arts|06": 444,
+      "Grade 1|English Language Arts|07": 444,
+      "Grade 1|English Language Arts|08": 444,
+      "Grade 1|English Language Arts|09": 445,
+      "Grade 1|English Language Arts|10": 445,
+      "Grade 1|English Language Arts|11": 444,
+      "Grade 1|English Language Arts|12": 445,
+      "Grade 1|English Language Arts|13": 444,
+      "Grade 1|English Language Arts|14": 444,
+      "Grade 1|English Language Arts|15": 444,
+      "Grade 1|Mathematics|01": 446,
+      "Grade 1|Mathematics|02": 447,
+      "Grade 1|Mathematics|03": 446,
+      "Grade 1|Mathematics|04": 448,
+      "Grade 1|Mathematics|05": 449,
+      "Grade 1|Mathematics|06": 447,
+      "Grade 1|Mathematics|07": 450,
+      "Grade 1|Mathematics|08": 451,
+      "Grade 1|Mathematics|09": 452,
+      "Grade 1|Mathematics|10": 452,
+      "Grade 1|Mathematics|11": 453,
+      "Grade 1|Mathematics|12": 451,
+      "Grade 1|Mathematics|13": 447,
+      "Grade 1|Mathematics|14": 450,
+      "Grade 1|Mathematics|15": 452,
+      "Grade 1|Science|01": 435,
+      "Grade 1|Science|02": 436,
+      "Grade 1|Science|03": 437,
+      "Grade 1|Science|04": 437,
+      "Grade 1|Science|05": 438,
+      "Grade 1|Science|06": 439,
+      "Grade 1|Science|07": 439,
+      "Grade 1|Science|08": 435,
+      "Grade 1|Science|09": 438,
+      "Grade 1|Science|10": 440,
+      "Grade 1|Science|11": 441,
+      "Grade 1|Science|12": 441,
+      "Grade 1|Science|13": 439,
+      "Grade 1|Science|14": 439,
+      "Grade 1|Science|15": 440,
       "Grade 1|History/Social Studies|01": 28,
       "Grade 1|History/Social Studies|02": 29,
       "Grade 1|History/Social Studies|03": 28,
@@ -5927,21 +8492,21 @@
       "Grade 1|Computers & Technology|13": 71,
       "Grade 1|Computers & Technology|14": 73,
       "Grade 1|Computers & Technology|15": 69,
-      "Grade 1|Physical Education|01": 45,
-      "Grade 1|Physical Education|02": 45,
-      "Grade 1|Physical Education|03": 45,
-      "Grade 1|Physical Education|04": 45,
-      "Grade 1|Physical Education|05": 46,
-      "Grade 1|Physical Education|06": 46,
-      "Grade 1|Physical Education|07": 46,
-      "Grade 1|Physical Education|08": 45,
-      "Grade 1|Physical Education|09": 46,
-      "Grade 1|Physical Education|10": 46,
-      "Grade 1|Physical Education|11": 46,
-      "Grade 1|Physical Education|12": 46,
-      "Grade 1|Physical Education|13": 46,
-      "Grade 1|Physical Education|14": 46,
-      "Grade 1|Physical Education|15": 46,
+      "Grade 1|Physical Education|01": 442,
+      "Grade 1|Physical Education|02": 442,
+      "Grade 1|Physical Education|03": 442,
+      "Grade 1|Physical Education|04": 442,
+      "Grade 1|Physical Education|05": 443,
+      "Grade 1|Physical Education|06": 443,
+      "Grade 1|Physical Education|07": 443,
+      "Grade 1|Physical Education|08": 442,
+      "Grade 1|Physical Education|09": 443,
+      "Grade 1|Physical Education|10": 443,
+      "Grade 1|Physical Education|11": 443,
+      "Grade 1|Physical Education|12": 443,
+      "Grade 1|Physical Education|13": 443,
+      "Grade 1|Physical Education|14": 443,
+      "Grade 1|Physical Education|15": 443,
       "Grade 1|Visual and Performing Arts|01": 75,
       "Grade 1|Visual and Performing Arts|02": 75,
       "Grade 1|Visual and Performing Arts|03": 75,
@@ -6002,51 +8567,51 @@
       "Grade 1|English Language Development|13": 78,
       "Grade 1|English Language Development|14": 78,
       "Grade 1|English Language Development|15": 78,
-      "Grade 2|English Language Arts|01": 79,
-      "Grade 2|English Language Arts|02": 79,
-      "Grade 2|English Language Arts|03": 79,
-      "Grade 2|English Language Arts|04": 79,
-      "Grade 2|English Language Arts|05": 80,
-      "Grade 2|English Language Arts|06": 79,
-      "Grade 2|English Language Arts|07": 79,
-      "Grade 2|English Language Arts|08": 79,
-      "Grade 2|English Language Arts|09": 80,
-      "Grade 2|English Language Arts|10": 80,
-      "Grade 2|English Language Arts|11": 79,
-      "Grade 2|English Language Arts|12": 80,
-      "Grade 2|English Language Arts|13": 79,
-      "Grade 2|English Language Arts|14": 79,
-      "Grade 2|English Language Arts|15": 79,
-      "Grade 2|Mathematics|01": 81,
-      "Grade 2|Mathematics|02": 82,
-      "Grade 2|Mathematics|03": 81,
-      "Grade 2|Mathematics|04": 83,
-      "Grade 2|Mathematics|05": 84,
-      "Grade 2|Mathematics|06": 82,
-      "Grade 2|Mathematics|07": 85,
-      "Grade 2|Mathematics|08": 86,
-      "Grade 2|Mathematics|09": 87,
-      "Grade 2|Mathematics|10": 87,
-      "Grade 2|Mathematics|11": 88,
-      "Grade 2|Mathematics|12": 86,
-      "Grade 2|Mathematics|13": 82,
-      "Grade 2|Mathematics|14": 85,
-      "Grade 2|Mathematics|15": 87,
-      "Grade 2|Science|01": 21,
-      "Grade 2|Science|02": 22,
-      "Grade 2|Science|03": 23,
-      "Grade 2|Science|04": 23,
-      "Grade 2|Science|05": 24,
-      "Grade 2|Science|06": 25,
-      "Grade 2|Science|07": 25,
-      "Grade 2|Science|08": 21,
-      "Grade 2|Science|09": 24,
-      "Grade 2|Science|10": 26,
-      "Grade 2|Science|11": 27,
-      "Grade 2|Science|12": 27,
-      "Grade 2|Science|13": 25,
-      "Grade 2|Science|14": 25,
-      "Grade 2|Science|15": 26,
+      "Grade 2|English Language Arts|01": 454,
+      "Grade 2|English Language Arts|02": 454,
+      "Grade 2|English Language Arts|03": 454,
+      "Grade 2|English Language Arts|04": 454,
+      "Grade 2|English Language Arts|05": 455,
+      "Grade 2|English Language Arts|06": 454,
+      "Grade 2|English Language Arts|07": 454,
+      "Grade 2|English Language Arts|08": 454,
+      "Grade 2|English Language Arts|09": 455,
+      "Grade 2|English Language Arts|10": 455,
+      "Grade 2|English Language Arts|11": 454,
+      "Grade 2|English Language Arts|12": 455,
+      "Grade 2|English Language Arts|13": 454,
+      "Grade 2|English Language Arts|14": 454,
+      "Grade 2|English Language Arts|15": 454,
+      "Grade 2|Mathematics|01": 456,
+      "Grade 2|Mathematics|02": 457,
+      "Grade 2|Mathematics|03": 456,
+      "Grade 2|Mathematics|04": 458,
+      "Grade 2|Mathematics|05": 459,
+      "Grade 2|Mathematics|06": 457,
+      "Grade 2|Mathematics|07": 460,
+      "Grade 2|Mathematics|08": 461,
+      "Grade 2|Mathematics|09": 462,
+      "Grade 2|Mathematics|10": 462,
+      "Grade 2|Mathematics|11": 463,
+      "Grade 2|Mathematics|12": 461,
+      "Grade 2|Mathematics|13": 457,
+      "Grade 2|Mathematics|14": 460,
+      "Grade 2|Mathematics|15": 462,
+      "Grade 2|Science|01": 435,
+      "Grade 2|Science|02": 436,
+      "Grade 2|Science|03": 437,
+      "Grade 2|Science|04": 437,
+      "Grade 2|Science|05": 438,
+      "Grade 2|Science|06": 439,
+      "Grade 2|Science|07": 439,
+      "Grade 2|Science|08": 435,
+      "Grade 2|Science|09": 438,
+      "Grade 2|Science|10": 440,
+      "Grade 2|Science|11": 441,
+      "Grade 2|Science|12": 441,
+      "Grade 2|Science|13": 439,
+      "Grade 2|Science|14": 439,
+      "Grade 2|Science|15": 440,
       "Grade 2|History/Social Studies|01": 28,
       "Grade 2|History/Social Studies|02": 29,
       "Grade 2|History/Social Studies|03": 28,
@@ -6077,21 +8642,21 @@
       "Grade 2|Computers & Technology|13": 99,
       "Grade 2|Computers & Technology|14": 101,
       "Grade 2|Computers & Technology|15": 97,
-      "Grade 2|Physical Education|01": 45,
-      "Grade 2|Physical Education|02": 45,
-      "Grade 2|Physical Education|03": 45,
-      "Grade 2|Physical Education|04": 45,
-      "Grade 2|Physical Education|05": 46,
-      "Grade 2|Physical Education|06": 46,
-      "Grade 2|Physical Education|07": 46,
-      "Grade 2|Physical Education|08": 45,
-      "Grade 2|Physical Education|09": 46,
-      "Grade 2|Physical Education|10": 46,
-      "Grade 2|Physical Education|11": 46,
-      "Grade 2|Physical Education|12": 46,
-      "Grade 2|Physical Education|13": 46,
-      "Grade 2|Physical Education|14": 46,
-      "Grade 2|Physical Education|15": 46,
+      "Grade 2|Physical Education|01": 442,
+      "Grade 2|Physical Education|02": 442,
+      "Grade 2|Physical Education|03": 442,
+      "Grade 2|Physical Education|04": 442,
+      "Grade 2|Physical Education|05": 443,
+      "Grade 2|Physical Education|06": 443,
+      "Grade 2|Physical Education|07": 443,
+      "Grade 2|Physical Education|08": 442,
+      "Grade 2|Physical Education|09": 443,
+      "Grade 2|Physical Education|10": 443,
+      "Grade 2|Physical Education|11": 443,
+      "Grade 2|Physical Education|12": 443,
+      "Grade 2|Physical Education|13": 443,
+      "Grade 2|Physical Education|14": 443,
+      "Grade 2|Physical Education|15": 443,
       "Grade 2|Visual and Performing Arts|01": 103,
       "Grade 2|Visual and Performing Arts|02": 103,
       "Grade 2|Visual and Performing Arts|03": 103,
@@ -6152,51 +8717,51 @@
       "Grade 2|English Language Development|13": 106,
       "Grade 2|English Language Development|14": 106,
       "Grade 2|English Language Development|15": 106,
-      "Grade 3|English Language Arts|01": 107,
-      "Grade 3|English Language Arts|02": 107,
-      "Grade 3|English Language Arts|03": 107,
-      "Grade 3|English Language Arts|04": 107,
-      "Grade 3|English Language Arts|05": 108,
-      "Grade 3|English Language Arts|06": 107,
-      "Grade 3|English Language Arts|07": 107,
-      "Grade 3|English Language Arts|08": 107,
-      "Grade 3|English Language Arts|09": 108,
-      "Grade 3|English Language Arts|10": 108,
-      "Grade 3|English Language Arts|11": 107,
-      "Grade 3|English Language Arts|12": 108,
-      "Grade 3|English Language Arts|13": 107,
-      "Grade 3|English Language Arts|14": 107,
-      "Grade 3|English Language Arts|15": 107,
-      "Grade 3|Mathematics|01": 109,
-      "Grade 3|Mathematics|02": 110,
-      "Grade 3|Mathematics|03": 109,
-      "Grade 3|Mathematics|04": 111,
-      "Grade 3|Mathematics|05": 112,
-      "Grade 3|Mathematics|06": 110,
-      "Grade 3|Mathematics|07": 113,
-      "Grade 3|Mathematics|08": 114,
-      "Grade 3|Mathematics|09": 115,
-      "Grade 3|Mathematics|10": 115,
-      "Grade 3|Mathematics|11": 116,
-      "Grade 3|Mathematics|12": 114,
-      "Grade 3|Mathematics|13": 110,
-      "Grade 3|Mathematics|14": 113,
-      "Grade 3|Mathematics|15": 115,
-      "Grade 3|Science|01": 117,
-      "Grade 3|Science|02": 118,
-      "Grade 3|Science|03": 119,
-      "Grade 3|Science|04": 119,
-      "Grade 3|Science|05": 120,
-      "Grade 3|Science|06": 121,
-      "Grade 3|Science|07": 121,
-      "Grade 3|Science|08": 117,
-      "Grade 3|Science|09": 120,
-      "Grade 3|Science|10": 122,
-      "Grade 3|Science|11": 123,
-      "Grade 3|Science|12": 123,
-      "Grade 3|Science|13": 121,
-      "Grade 3|Science|14": 121,
-      "Grade 3|Science|15": 122,
+      "Grade 3|English Language Arts|01": 464,
+      "Grade 3|English Language Arts|02": 464,
+      "Grade 3|English Language Arts|03": 464,
+      "Grade 3|English Language Arts|04": 464,
+      "Grade 3|English Language Arts|05": 465,
+      "Grade 3|English Language Arts|06": 464,
+      "Grade 3|English Language Arts|07": 464,
+      "Grade 3|English Language Arts|08": 464,
+      "Grade 3|English Language Arts|09": 465,
+      "Grade 3|English Language Arts|10": 465,
+      "Grade 3|English Language Arts|11": 464,
+      "Grade 3|English Language Arts|12": 465,
+      "Grade 3|English Language Arts|13": 464,
+      "Grade 3|English Language Arts|14": 464,
+      "Grade 3|English Language Arts|15": 464,
+      "Grade 3|Mathematics|01": 466,
+      "Grade 3|Mathematics|02": 467,
+      "Grade 3|Mathematics|03": 466,
+      "Grade 3|Mathematics|04": 468,
+      "Grade 3|Mathematics|05": 469,
+      "Grade 3|Mathematics|06": 467,
+      "Grade 3|Mathematics|07": 470,
+      "Grade 3|Mathematics|08": 471,
+      "Grade 3|Mathematics|09": 472,
+      "Grade 3|Mathematics|10": 472,
+      "Grade 3|Mathematics|11": 473,
+      "Grade 3|Mathematics|12": 471,
+      "Grade 3|Mathematics|13": 467,
+      "Grade 3|Mathematics|14": 470,
+      "Grade 3|Mathematics|15": 472,
+      "Grade 3|Science|01": 474,
+      "Grade 3|Science|02": 475,
+      "Grade 3|Science|03": 476,
+      "Grade 3|Science|04": 476,
+      "Grade 3|Science|05": 477,
+      "Grade 3|Science|06": 478,
+      "Grade 3|Science|07": 478,
+      "Grade 3|Science|08": 474,
+      "Grade 3|Science|09": 477,
+      "Grade 3|Science|10": 479,
+      "Grade 3|Science|11": 480,
+      "Grade 3|Science|12": 480,
+      "Grade 3|Science|13": 478,
+      "Grade 3|Science|14": 478,
+      "Grade 3|Science|15": 479,
       "Grade 3|History/Social Studies|01": 28,
       "Grade 3|History/Social Studies|02": 29,
       "Grade 3|History/Social Studies|03": 28,
@@ -6227,21 +8792,21 @@
       "Grade 3|Computers & Technology|13": 134,
       "Grade 3|Computers & Technology|14": 136,
       "Grade 3|Computers & Technology|15": 132,
-      "Grade 3|Physical Education|01": 138,
-      "Grade 3|Physical Education|02": 138,
-      "Grade 3|Physical Education|03": 138,
-      "Grade 3|Physical Education|04": 138,
-      "Grade 3|Physical Education|05": 139,
-      "Grade 3|Physical Education|06": 140,
-      "Grade 3|Physical Education|07": 140,
-      "Grade 3|Physical Education|08": 138,
-      "Grade 3|Physical Education|09": 139,
-      "Grade 3|Physical Education|10": 139,
-      "Grade 3|Physical Education|11": 141,
-      "Grade 3|Physical Education|12": 140,
-      "Grade 3|Physical Education|13": 140,
-      "Grade 3|Physical Education|14": 141,
-      "Grade 3|Physical Education|15": 140,
+      "Grade 3|Physical Education|01": 481,
+      "Grade 3|Physical Education|02": 481,
+      "Grade 3|Physical Education|03": 481,
+      "Grade 3|Physical Education|04": 481,
+      "Grade 3|Physical Education|05": 482,
+      "Grade 3|Physical Education|06": 483,
+      "Grade 3|Physical Education|07": 483,
+      "Grade 3|Physical Education|08": 481,
+      "Grade 3|Physical Education|09": 482,
+      "Grade 3|Physical Education|10": 482,
+      "Grade 3|Physical Education|11": 484,
+      "Grade 3|Physical Education|12": 483,
+      "Grade 3|Physical Education|13": 483,
+      "Grade 3|Physical Education|14": 484,
+      "Grade 3|Physical Education|15": 483,
       "Grade 3|Visual and Performing Arts|01": 142,
       "Grade 3|Visual and Performing Arts|02": 142,
       "Grade 3|Visual and Performing Arts|03": 142,
@@ -6302,51 +8867,51 @@
       "Grade 3|English Language Development|13": 145,
       "Grade 3|English Language Development|14": 145,
       "Grade 3|English Language Development|15": 145,
-      "Grade 4|English Language Arts|01": 146,
-      "Grade 4|English Language Arts|02": 146,
-      "Grade 4|English Language Arts|03": 146,
-      "Grade 4|English Language Arts|04": 146,
-      "Grade 4|English Language Arts|05": 147,
-      "Grade 4|English Language Arts|06": 146,
-      "Grade 4|English Language Arts|07": 146,
-      "Grade 4|English Language Arts|08": 146,
-      "Grade 4|English Language Arts|09": 147,
-      "Grade 4|English Language Arts|10": 147,
-      "Grade 4|English Language Arts|11": 146,
-      "Grade 4|English Language Arts|12": 147,
-      "Grade 4|English Language Arts|13": 146,
-      "Grade 4|English Language Arts|14": 146,
-      "Grade 4|English Language Arts|15": 146,
-      "Grade 4|Mathematics|01": 148,
-      "Grade 4|Mathematics|02": 149,
-      "Grade 4|Mathematics|03": 148,
-      "Grade 4|Mathematics|04": 150,
-      "Grade 4|Mathematics|05": 151,
-      "Grade 4|Mathematics|06": 149,
-      "Grade 4|Mathematics|07": 152,
-      "Grade 4|Mathematics|08": 153,
-      "Grade 4|Mathematics|09": 154,
-      "Grade 4|Mathematics|10": 154,
-      "Grade 4|Mathematics|11": 155,
-      "Grade 4|Mathematics|12": 153,
-      "Grade 4|Mathematics|13": 149,
-      "Grade 4|Mathematics|14": 152,
-      "Grade 4|Mathematics|15": 154,
-      "Grade 4|Science|01": 117,
-      "Grade 4|Science|02": 118,
-      "Grade 4|Science|03": 119,
-      "Grade 4|Science|04": 119,
-      "Grade 4|Science|05": 120,
-      "Grade 4|Science|06": 121,
-      "Grade 4|Science|07": 121,
-      "Grade 4|Science|08": 117,
-      "Grade 4|Science|09": 120,
-      "Grade 4|Science|10": 122,
-      "Grade 4|Science|11": 123,
-      "Grade 4|Science|12": 123,
-      "Grade 4|Science|13": 121,
-      "Grade 4|Science|14": 121,
-      "Grade 4|Science|15": 122,
+      "Grade 4|English Language Arts|01": 485,
+      "Grade 4|English Language Arts|02": 485,
+      "Grade 4|English Language Arts|03": 485,
+      "Grade 4|English Language Arts|04": 485,
+      "Grade 4|English Language Arts|05": 486,
+      "Grade 4|English Language Arts|06": 485,
+      "Grade 4|English Language Arts|07": 485,
+      "Grade 4|English Language Arts|08": 485,
+      "Grade 4|English Language Arts|09": 486,
+      "Grade 4|English Language Arts|10": 486,
+      "Grade 4|English Language Arts|11": 485,
+      "Grade 4|English Language Arts|12": 486,
+      "Grade 4|English Language Arts|13": 485,
+      "Grade 4|English Language Arts|14": 485,
+      "Grade 4|English Language Arts|15": 485,
+      "Grade 4|Mathematics|01": 487,
+      "Grade 4|Mathematics|02": 488,
+      "Grade 4|Mathematics|03": 487,
+      "Grade 4|Mathematics|04": 489,
+      "Grade 4|Mathematics|05": 490,
+      "Grade 4|Mathematics|06": 488,
+      "Grade 4|Mathematics|07": 491,
+      "Grade 4|Mathematics|08": 492,
+      "Grade 4|Mathematics|09": 493,
+      "Grade 4|Mathematics|10": 493,
+      "Grade 4|Mathematics|11": 494,
+      "Grade 4|Mathematics|12": 492,
+      "Grade 4|Mathematics|13": 488,
+      "Grade 4|Mathematics|14": 491,
+      "Grade 4|Mathematics|15": 493,
+      "Grade 4|Science|01": 474,
+      "Grade 4|Science|02": 475,
+      "Grade 4|Science|03": 476,
+      "Grade 4|Science|04": 476,
+      "Grade 4|Science|05": 477,
+      "Grade 4|Science|06": 478,
+      "Grade 4|Science|07": 478,
+      "Grade 4|Science|08": 474,
+      "Grade 4|Science|09": 477,
+      "Grade 4|Science|10": 479,
+      "Grade 4|Science|11": 480,
+      "Grade 4|Science|12": 480,
+      "Grade 4|Science|13": 478,
+      "Grade 4|Science|14": 478,
+      "Grade 4|Science|15": 479,
       "Grade 4|History/Social Studies|01": 28,
       "Grade 4|History/Social Studies|02": 29,
       "Grade 4|History/Social Studies|03": 28,
@@ -6377,21 +8942,21 @@
       "Grade 4|Computers & Technology|13": 166,
       "Grade 4|Computers & Technology|14": 168,
       "Grade 4|Computers & Technology|15": 164,
-      "Grade 4|Physical Education|01": 138,
-      "Grade 4|Physical Education|02": 138,
-      "Grade 4|Physical Education|03": 138,
-      "Grade 4|Physical Education|04": 138,
-      "Grade 4|Physical Education|05": 139,
-      "Grade 4|Physical Education|06": 140,
-      "Grade 4|Physical Education|07": 140,
-      "Grade 4|Physical Education|08": 138,
-      "Grade 4|Physical Education|09": 139,
-      "Grade 4|Physical Education|10": 139,
-      "Grade 4|Physical Education|11": 141,
-      "Grade 4|Physical Education|12": 140,
-      "Grade 4|Physical Education|13": 140,
-      "Grade 4|Physical Education|14": 141,
-      "Grade 4|Physical Education|15": 140,
+      "Grade 4|Physical Education|01": 481,
+      "Grade 4|Physical Education|02": 481,
+      "Grade 4|Physical Education|03": 481,
+      "Grade 4|Physical Education|04": 481,
+      "Grade 4|Physical Education|05": 482,
+      "Grade 4|Physical Education|06": 483,
+      "Grade 4|Physical Education|07": 483,
+      "Grade 4|Physical Education|08": 481,
+      "Grade 4|Physical Education|09": 482,
+      "Grade 4|Physical Education|10": 482,
+      "Grade 4|Physical Education|11": 484,
+      "Grade 4|Physical Education|12": 483,
+      "Grade 4|Physical Education|13": 483,
+      "Grade 4|Physical Education|14": 484,
+      "Grade 4|Physical Education|15": 483,
       "Grade 4|Visual and Performing Arts|01": 170,
       "Grade 4|Visual and Performing Arts|02": 170,
       "Grade 4|Visual and Performing Arts|03": 170,
@@ -6452,51 +9017,51 @@
       "Grade 4|English Language Development|13": 173,
       "Grade 4|English Language Development|14": 173,
       "Grade 4|English Language Development|15": 173,
-      "Grade 5|English Language Arts|01": 174,
-      "Grade 5|English Language Arts|02": 174,
-      "Grade 5|English Language Arts|03": 174,
-      "Grade 5|English Language Arts|04": 174,
-      "Grade 5|English Language Arts|05": 175,
-      "Grade 5|English Language Arts|06": 174,
-      "Grade 5|English Language Arts|07": 174,
-      "Grade 5|English Language Arts|08": 174,
-      "Grade 5|English Language Arts|09": 175,
-      "Grade 5|English Language Arts|10": 175,
-      "Grade 5|English Language Arts|11": 174,
-      "Grade 5|English Language Arts|12": 175,
-      "Grade 5|English Language Arts|13": 174,
-      "Grade 5|English Language Arts|14": 174,
-      "Grade 5|English Language Arts|15": 174,
-      "Grade 5|Mathematics|01": 176,
-      "Grade 5|Mathematics|02": 177,
-      "Grade 5|Mathematics|03": 176,
-      "Grade 5|Mathematics|04": 178,
-      "Grade 5|Mathematics|05": 179,
-      "Grade 5|Mathematics|06": 177,
-      "Grade 5|Mathematics|07": 180,
-      "Grade 5|Mathematics|08": 181,
-      "Grade 5|Mathematics|09": 182,
-      "Grade 5|Mathematics|10": 182,
-      "Grade 5|Mathematics|11": 183,
-      "Grade 5|Mathematics|12": 181,
-      "Grade 5|Mathematics|13": 177,
-      "Grade 5|Mathematics|14": 180,
-      "Grade 5|Mathematics|15": 182,
-      "Grade 5|Science|01": 117,
-      "Grade 5|Science|02": 118,
-      "Grade 5|Science|03": 119,
-      "Grade 5|Science|04": 119,
-      "Grade 5|Science|05": 120,
-      "Grade 5|Science|06": 121,
-      "Grade 5|Science|07": 121,
-      "Grade 5|Science|08": 117,
-      "Grade 5|Science|09": 120,
-      "Grade 5|Science|10": 122,
-      "Grade 5|Science|11": 123,
-      "Grade 5|Science|12": 123,
-      "Grade 5|Science|13": 121,
-      "Grade 5|Science|14": 121,
-      "Grade 5|Science|15": 122,
+      "Grade 5|English Language Arts|01": 495,
+      "Grade 5|English Language Arts|02": 495,
+      "Grade 5|English Language Arts|03": 495,
+      "Grade 5|English Language Arts|04": 495,
+      "Grade 5|English Language Arts|05": 496,
+      "Grade 5|English Language Arts|06": 495,
+      "Grade 5|English Language Arts|07": 495,
+      "Grade 5|English Language Arts|08": 495,
+      "Grade 5|English Language Arts|09": 496,
+      "Grade 5|English Language Arts|10": 496,
+      "Grade 5|English Language Arts|11": 495,
+      "Grade 5|English Language Arts|12": 496,
+      "Grade 5|English Language Arts|13": 495,
+      "Grade 5|English Language Arts|14": 495,
+      "Grade 5|English Language Arts|15": 495,
+      "Grade 5|Mathematics|01": 497,
+      "Grade 5|Mathematics|02": 498,
+      "Grade 5|Mathematics|03": 497,
+      "Grade 5|Mathematics|04": 499,
+      "Grade 5|Mathematics|05": 500,
+      "Grade 5|Mathematics|06": 498,
+      "Grade 5|Mathematics|07": 501,
+      "Grade 5|Mathematics|08": 502,
+      "Grade 5|Mathematics|09": 503,
+      "Grade 5|Mathematics|10": 503,
+      "Grade 5|Mathematics|11": 504,
+      "Grade 5|Mathematics|12": 502,
+      "Grade 5|Mathematics|13": 498,
+      "Grade 5|Mathematics|14": 501,
+      "Grade 5|Mathematics|15": 503,
+      "Grade 5|Science|01": 474,
+      "Grade 5|Science|02": 475,
+      "Grade 5|Science|03": 476,
+      "Grade 5|Science|04": 476,
+      "Grade 5|Science|05": 477,
+      "Grade 5|Science|06": 478,
+      "Grade 5|Science|07": 478,
+      "Grade 5|Science|08": 474,
+      "Grade 5|Science|09": 477,
+      "Grade 5|Science|10": 479,
+      "Grade 5|Science|11": 480,
+      "Grade 5|Science|12": 480,
+      "Grade 5|Science|13": 478,
+      "Grade 5|Science|14": 478,
+      "Grade 5|Science|15": 479,
       "Grade 5|History/Social Studies|01": 28,
       "Grade 5|History/Social Studies|02": 29,
       "Grade 5|History/Social Studies|03": 28,
@@ -6527,21 +9092,21 @@
       "Grade 5|Computers & Technology|13": 194,
       "Grade 5|Computers & Technology|14": 196,
       "Grade 5|Computers & Technology|15": 192,
-      "Grade 5|Physical Education|01": 138,
-      "Grade 5|Physical Education|02": 138,
-      "Grade 5|Physical Education|03": 138,
-      "Grade 5|Physical Education|04": 138,
-      "Grade 5|Physical Education|05": 139,
-      "Grade 5|Physical Education|06": 140,
-      "Grade 5|Physical Education|07": 140,
-      "Grade 5|Physical Education|08": 138,
-      "Grade 5|Physical Education|09": 139,
-      "Grade 5|Physical Education|10": 139,
-      "Grade 5|Physical Education|11": 141,
-      "Grade 5|Physical Education|12": 140,
-      "Grade 5|Physical Education|13": 140,
-      "Grade 5|Physical Education|14": 141,
-      "Grade 5|Physical Education|15": 140,
+      "Grade 5|Physical Education|01": 481,
+      "Grade 5|Physical Education|02": 481,
+      "Grade 5|Physical Education|03": 481,
+      "Grade 5|Physical Education|04": 481,
+      "Grade 5|Physical Education|05": 482,
+      "Grade 5|Physical Education|06": 483,
+      "Grade 5|Physical Education|07": 483,
+      "Grade 5|Physical Education|08": 481,
+      "Grade 5|Physical Education|09": 482,
+      "Grade 5|Physical Education|10": 482,
+      "Grade 5|Physical Education|11": 484,
+      "Grade 5|Physical Education|12": 483,
+      "Grade 5|Physical Education|13": 483,
+      "Grade 5|Physical Education|14": 484,
+      "Grade 5|Physical Education|15": 483,
       "Grade 5|Visual and Performing Arts|01": 198,
       "Grade 5|Visual and Performing Arts|02": 198,
       "Grade 5|Visual and Performing Arts|03": 198,
@@ -6602,51 +9167,51 @@
       "Grade 5|English Language Development|13": 201,
       "Grade 5|English Language Development|14": 201,
       "Grade 5|English Language Development|15": 201,
-      "Grade 6|English Language Arts|01": 202,
-      "Grade 6|English Language Arts|02": 202,
-      "Grade 6|English Language Arts|03": 202,
-      "Grade 6|English Language Arts|04": 202,
-      "Grade 6|English Language Arts|05": 203,
-      "Grade 6|English Language Arts|06": 202,
-      "Grade 6|English Language Arts|07": 202,
-      "Grade 6|English Language Arts|08": 202,
-      "Grade 6|English Language Arts|09": 203,
-      "Grade 6|English Language Arts|10": 203,
-      "Grade 6|English Language Arts|11": 202,
-      "Grade 6|English Language Arts|12": 203,
-      "Grade 6|English Language Arts|13": 202,
-      "Grade 6|English Language Arts|14": 202,
-      "Grade 6|English Language Arts|15": 202,
-      "Grade 6|Mathematics|01": 204,
-      "Grade 6|Mathematics|02": 205,
-      "Grade 6|Mathematics|03": 204,
-      "Grade 6|Mathematics|04": 206,
-      "Grade 6|Mathematics|05": 207,
-      "Grade 6|Mathematics|06": 205,
-      "Grade 6|Mathematics|07": 208,
-      "Grade 6|Mathematics|08": 209,
-      "Grade 6|Mathematics|09": 210,
-      "Grade 6|Mathematics|10": 210,
-      "Grade 6|Mathematics|11": 211,
-      "Grade 6|Mathematics|12": 209,
-      "Grade 6|Mathematics|13": 205,
-      "Grade 6|Mathematics|14": 208,
-      "Grade 6|Mathematics|15": 210,
-      "Grade 6|Science|01": 212,
-      "Grade 6|Science|02": 213,
-      "Grade 6|Science|03": 214,
-      "Grade 6|Science|04": 214,
-      "Grade 6|Science|05": 215,
-      "Grade 6|Science|06": 216,
-      "Grade 6|Science|07": 216,
-      "Grade 6|Science|08": 212,
-      "Grade 6|Science|09": 215,
-      "Grade 6|Science|10": 217,
-      "Grade 6|Science|11": 218,
-      "Grade 6|Science|12": 218,
-      "Grade 6|Science|13": 216,
-      "Grade 6|Science|14": 216,
-      "Grade 6|Science|15": 217,
+      "Grade 6|English Language Arts|01": 505,
+      "Grade 6|English Language Arts|02": 505,
+      "Grade 6|English Language Arts|03": 505,
+      "Grade 6|English Language Arts|04": 505,
+      "Grade 6|English Language Arts|05": 506,
+      "Grade 6|English Language Arts|06": 505,
+      "Grade 6|English Language Arts|07": 505,
+      "Grade 6|English Language Arts|08": 505,
+      "Grade 6|English Language Arts|09": 506,
+      "Grade 6|English Language Arts|10": 506,
+      "Grade 6|English Language Arts|11": 505,
+      "Grade 6|English Language Arts|12": 506,
+      "Grade 6|English Language Arts|13": 505,
+      "Grade 6|English Language Arts|14": 505,
+      "Grade 6|English Language Arts|15": 505,
+      "Grade 6|Mathematics|01": 507,
+      "Grade 6|Mathematics|02": 508,
+      "Grade 6|Mathematics|03": 507,
+      "Grade 6|Mathematics|04": 509,
+      "Grade 6|Mathematics|05": 510,
+      "Grade 6|Mathematics|06": 508,
+      "Grade 6|Mathematics|07": 511,
+      "Grade 6|Mathematics|08": 512,
+      "Grade 6|Mathematics|09": 513,
+      "Grade 6|Mathematics|10": 513,
+      "Grade 6|Mathematics|11": 514,
+      "Grade 6|Mathematics|12": 512,
+      "Grade 6|Mathematics|13": 508,
+      "Grade 6|Mathematics|14": 511,
+      "Grade 6|Mathematics|15": 513,
+      "Grade 6|Science|01": 515,
+      "Grade 6|Science|02": 516,
+      "Grade 6|Science|03": 517,
+      "Grade 6|Science|04": 517,
+      "Grade 6|Science|05": 518,
+      "Grade 6|Science|06": 519,
+      "Grade 6|Science|07": 519,
+      "Grade 6|Science|08": 515,
+      "Grade 6|Science|09": 518,
+      "Grade 6|Science|10": 520,
+      "Grade 6|Science|11": 521,
+      "Grade 6|Science|12": 521,
+      "Grade 6|Science|13": 519,
+      "Grade 6|Science|14": 519,
+      "Grade 6|Science|15": 520,
       "Grade 6|History/Social Studies|01": 219,
       "Grade 6|History/Social Studies|02": 220,
       "Grade 6|History/Social Studies|03": 219,
@@ -6677,21 +9242,21 @@
       "Grade 6|Computers & Technology|13": 232,
       "Grade 6|Computers & Technology|14": 234,
       "Grade 6|Computers & Technology|15": 230,
-      "Grade 6|Physical Education|01": 236,
-      "Grade 6|Physical Education|02": 236,
-      "Grade 6|Physical Education|03": 236,
-      "Grade 6|Physical Education|04": 236,
-      "Grade 6|Physical Education|05": 237,
-      "Grade 6|Physical Education|06": 238,
-      "Grade 6|Physical Education|07": 238,
-      "Grade 6|Physical Education|08": 236,
-      "Grade 6|Physical Education|09": 237,
-      "Grade 6|Physical Education|10": 237,
-      "Grade 6|Physical Education|11": 239,
-      "Grade 6|Physical Education|12": 238,
-      "Grade 6|Physical Education|13": 238,
-      "Grade 6|Physical Education|14": 239,
-      "Grade 6|Physical Education|15": 238,
+      "Grade 6|Physical Education|01": 522,
+      "Grade 6|Physical Education|02": 522,
+      "Grade 6|Physical Education|03": 522,
+      "Grade 6|Physical Education|04": 522,
+      "Grade 6|Physical Education|05": 523,
+      "Grade 6|Physical Education|06": 524,
+      "Grade 6|Physical Education|07": 524,
+      "Grade 6|Physical Education|08": 522,
+      "Grade 6|Physical Education|09": 523,
+      "Grade 6|Physical Education|10": 523,
+      "Grade 6|Physical Education|11": 525,
+      "Grade 6|Physical Education|12": 524,
+      "Grade 6|Physical Education|13": 524,
+      "Grade 6|Physical Education|14": 525,
+      "Grade 6|Physical Education|15": 524,
       "Grade 6|Visual and Performing Arts|01": 240,
       "Grade 6|Visual and Performing Arts|02": 240,
       "Grade 6|Visual and Performing Arts|03": 240,
@@ -6752,51 +9317,51 @@
       "Grade 6|English Language Development|13": 243,
       "Grade 6|English Language Development|14": 243,
       "Grade 6|English Language Development|15": 243,
-      "Grade 7|English Language Arts|01": 244,
-      "Grade 7|English Language Arts|02": 244,
-      "Grade 7|English Language Arts|03": 244,
-      "Grade 7|English Language Arts|04": 244,
-      "Grade 7|English Language Arts|05": 245,
-      "Grade 7|English Language Arts|06": 244,
-      "Grade 7|English Language Arts|07": 244,
-      "Grade 7|English Language Arts|08": 244,
-      "Grade 7|English Language Arts|09": 245,
-      "Grade 7|English Language Arts|10": 245,
-      "Grade 7|English Language Arts|11": 244,
-      "Grade 7|English Language Arts|12": 245,
-      "Grade 7|English Language Arts|13": 244,
-      "Grade 7|English Language Arts|14": 244,
-      "Grade 7|English Language Arts|15": 244,
-      "Grade 7|Mathematics|01": 246,
-      "Grade 7|Mathematics|02": 247,
-      "Grade 7|Mathematics|03": 246,
-      "Grade 7|Mathematics|04": 248,
-      "Grade 7|Mathematics|05": 249,
-      "Grade 7|Mathematics|06": 247,
-      "Grade 7|Mathematics|07": 250,
-      "Grade 7|Mathematics|08": 251,
-      "Grade 7|Mathematics|09": 252,
-      "Grade 7|Mathematics|10": 252,
-      "Grade 7|Mathematics|11": 253,
-      "Grade 7|Mathematics|12": 251,
-      "Grade 7|Mathematics|13": 247,
-      "Grade 7|Mathematics|14": 250,
-      "Grade 7|Mathematics|15": 252,
-      "Grade 7|Science|01": 212,
-      "Grade 7|Science|02": 213,
-      "Grade 7|Science|03": 214,
-      "Grade 7|Science|04": 214,
-      "Grade 7|Science|05": 215,
-      "Grade 7|Science|06": 216,
-      "Grade 7|Science|07": 216,
-      "Grade 7|Science|08": 212,
-      "Grade 7|Science|09": 215,
-      "Grade 7|Science|10": 217,
-      "Grade 7|Science|11": 218,
-      "Grade 7|Science|12": 218,
-      "Grade 7|Science|13": 216,
-      "Grade 7|Science|14": 216,
-      "Grade 7|Science|15": 217,
+      "Grade 7|English Language Arts|01": 526,
+      "Grade 7|English Language Arts|02": 526,
+      "Grade 7|English Language Arts|03": 526,
+      "Grade 7|English Language Arts|04": 526,
+      "Grade 7|English Language Arts|05": 527,
+      "Grade 7|English Language Arts|06": 526,
+      "Grade 7|English Language Arts|07": 526,
+      "Grade 7|English Language Arts|08": 526,
+      "Grade 7|English Language Arts|09": 527,
+      "Grade 7|English Language Arts|10": 527,
+      "Grade 7|English Language Arts|11": 526,
+      "Grade 7|English Language Arts|12": 527,
+      "Grade 7|English Language Arts|13": 526,
+      "Grade 7|English Language Arts|14": 526,
+      "Grade 7|English Language Arts|15": 526,
+      "Grade 7|Mathematics|01": 528,
+      "Grade 7|Mathematics|02": 529,
+      "Grade 7|Mathematics|03": 528,
+      "Grade 7|Mathematics|04": 530,
+      "Grade 7|Mathematics|05": 531,
+      "Grade 7|Mathematics|06": 529,
+      "Grade 7|Mathematics|07": 532,
+      "Grade 7|Mathematics|08": 533,
+      "Grade 7|Mathematics|09": 534,
+      "Grade 7|Mathematics|10": 534,
+      "Grade 7|Mathematics|11": 535,
+      "Grade 7|Mathematics|12": 533,
+      "Grade 7|Mathematics|13": 529,
+      "Grade 7|Mathematics|14": 532,
+      "Grade 7|Mathematics|15": 534,
+      "Grade 7|Science|01": 515,
+      "Grade 7|Science|02": 516,
+      "Grade 7|Science|03": 517,
+      "Grade 7|Science|04": 517,
+      "Grade 7|Science|05": 518,
+      "Grade 7|Science|06": 519,
+      "Grade 7|Science|07": 519,
+      "Grade 7|Science|08": 515,
+      "Grade 7|Science|09": 518,
+      "Grade 7|Science|10": 520,
+      "Grade 7|Science|11": 521,
+      "Grade 7|Science|12": 521,
+      "Grade 7|Science|13": 519,
+      "Grade 7|Science|14": 519,
+      "Grade 7|Science|15": 520,
       "Grade 7|History/Social Studies|01": 219,
       "Grade 7|History/Social Studies|02": 220,
       "Grade 7|History/Social Studies|03": 219,
@@ -6827,21 +9392,21 @@
       "Grade 7|Computers & Technology|13": 264,
       "Grade 7|Computers & Technology|14": 266,
       "Grade 7|Computers & Technology|15": 262,
-      "Grade 7|Physical Education|01": 236,
-      "Grade 7|Physical Education|02": 236,
-      "Grade 7|Physical Education|03": 236,
-      "Grade 7|Physical Education|04": 236,
-      "Grade 7|Physical Education|05": 237,
-      "Grade 7|Physical Education|06": 238,
-      "Grade 7|Physical Education|07": 238,
-      "Grade 7|Physical Education|08": 236,
-      "Grade 7|Physical Education|09": 237,
-      "Grade 7|Physical Education|10": 237,
-      "Grade 7|Physical Education|11": 239,
-      "Grade 7|Physical Education|12": 238,
-      "Grade 7|Physical Education|13": 238,
-      "Grade 7|Physical Education|14": 239,
-      "Grade 7|Physical Education|15": 238,
+      "Grade 7|Physical Education|01": 522,
+      "Grade 7|Physical Education|02": 522,
+      "Grade 7|Physical Education|03": 522,
+      "Grade 7|Physical Education|04": 522,
+      "Grade 7|Physical Education|05": 523,
+      "Grade 7|Physical Education|06": 524,
+      "Grade 7|Physical Education|07": 524,
+      "Grade 7|Physical Education|08": 522,
+      "Grade 7|Physical Education|09": 523,
+      "Grade 7|Physical Education|10": 523,
+      "Grade 7|Physical Education|11": 525,
+      "Grade 7|Physical Education|12": 524,
+      "Grade 7|Physical Education|13": 524,
+      "Grade 7|Physical Education|14": 525,
+      "Grade 7|Physical Education|15": 524,
       "Grade 7|Visual and Performing Arts|01": 268,
       "Grade 7|Visual and Performing Arts|02": 268,
       "Grade 7|Visual and Performing Arts|03": 268,
@@ -6902,51 +9467,51 @@
       "Grade 7|English Language Development|13": 271,
       "Grade 7|English Language Development|14": 271,
       "Grade 7|English Language Development|15": 271,
-      "Grade 8|English Language Arts|01": 272,
-      "Grade 8|English Language Arts|02": 272,
-      "Grade 8|English Language Arts|03": 272,
-      "Grade 8|English Language Arts|04": 272,
-      "Grade 8|English Language Arts|05": 273,
-      "Grade 8|English Language Arts|06": 272,
-      "Grade 8|English Language Arts|07": 272,
-      "Grade 8|English Language Arts|08": 272,
-      "Grade 8|English Language Arts|09": 273,
-      "Grade 8|English Language Arts|10": 273,
-      "Grade 8|English Language Arts|11": 272,
-      "Grade 8|English Language Arts|12": 273,
-      "Grade 8|English Language Arts|13": 272,
-      "Grade 8|English Language Arts|14": 272,
-      "Grade 8|English Language Arts|15": 272,
-      "Grade 8|Mathematics|01": 274,
-      "Grade 8|Mathematics|02": 275,
-      "Grade 8|Mathematics|03": 274,
-      "Grade 8|Mathematics|04": 276,
-      "Grade 8|Mathematics|05": 277,
-      "Grade 8|Mathematics|06": 275,
-      "Grade 8|Mathematics|07": 278,
-      "Grade 8|Mathematics|08": 279,
-      "Grade 8|Mathematics|09": 280,
-      "Grade 8|Mathematics|10": 280,
-      "Grade 8|Mathematics|11": 281,
-      "Grade 8|Mathematics|12": 279,
-      "Grade 8|Mathematics|13": 275,
-      "Grade 8|Mathematics|14": 278,
-      "Grade 8|Mathematics|15": 280,
-      "Grade 8|Science|01": 212,
-      "Grade 8|Science|02": 213,
-      "Grade 8|Science|03": 214,
-      "Grade 8|Science|04": 214,
-      "Grade 8|Science|05": 215,
-      "Grade 8|Science|06": 216,
-      "Grade 8|Science|07": 216,
-      "Grade 8|Science|08": 212,
-      "Grade 8|Science|09": 215,
-      "Grade 8|Science|10": 217,
-      "Grade 8|Science|11": 218,
-      "Grade 8|Science|12": 218,
-      "Grade 8|Science|13": 216,
-      "Grade 8|Science|14": 216,
-      "Grade 8|Science|15": 217,
+      "Grade 8|English Language Arts|01": 536,
+      "Grade 8|English Language Arts|02": 536,
+      "Grade 8|English Language Arts|03": 536,
+      "Grade 8|English Language Arts|04": 536,
+      "Grade 8|English Language Arts|05": 537,
+      "Grade 8|English Language Arts|06": 536,
+      "Grade 8|English Language Arts|07": 536,
+      "Grade 8|English Language Arts|08": 536,
+      "Grade 8|English Language Arts|09": 537,
+      "Grade 8|English Language Arts|10": 537,
+      "Grade 8|English Language Arts|11": 536,
+      "Grade 8|English Language Arts|12": 537,
+      "Grade 8|English Language Arts|13": 536,
+      "Grade 8|English Language Arts|14": 536,
+      "Grade 8|English Language Arts|15": 536,
+      "Grade 8|Mathematics|01": 538,
+      "Grade 8|Mathematics|02": 539,
+      "Grade 8|Mathematics|03": 538,
+      "Grade 8|Mathematics|04": 540,
+      "Grade 8|Mathematics|05": 541,
+      "Grade 8|Mathematics|06": 539,
+      "Grade 8|Mathematics|07": 542,
+      "Grade 8|Mathematics|08": 543,
+      "Grade 8|Mathematics|09": 544,
+      "Grade 8|Mathematics|10": 544,
+      "Grade 8|Mathematics|11": 545,
+      "Grade 8|Mathematics|12": 543,
+      "Grade 8|Mathematics|13": 539,
+      "Grade 8|Mathematics|14": 542,
+      "Grade 8|Mathematics|15": 544,
+      "Grade 8|Science|01": 515,
+      "Grade 8|Science|02": 516,
+      "Grade 8|Science|03": 517,
+      "Grade 8|Science|04": 517,
+      "Grade 8|Science|05": 518,
+      "Grade 8|Science|06": 519,
+      "Grade 8|Science|07": 519,
+      "Grade 8|Science|08": 515,
+      "Grade 8|Science|09": 518,
+      "Grade 8|Science|10": 520,
+      "Grade 8|Science|11": 521,
+      "Grade 8|Science|12": 521,
+      "Grade 8|Science|13": 519,
+      "Grade 8|Science|14": 519,
+      "Grade 8|Science|15": 520,
       "Grade 8|History/Social Studies|01": 219,
       "Grade 8|History/Social Studies|02": 220,
       "Grade 8|History/Social Studies|03": 219,
@@ -6977,21 +9542,21 @@
       "Grade 8|Computers & Technology|13": 292,
       "Grade 8|Computers & Technology|14": 294,
       "Grade 8|Computers & Technology|15": 290,
-      "Grade 8|Physical Education|01": 236,
-      "Grade 8|Physical Education|02": 236,
-      "Grade 8|Physical Education|03": 236,
-      "Grade 8|Physical Education|04": 236,
-      "Grade 8|Physical Education|05": 237,
-      "Grade 8|Physical Education|06": 238,
-      "Grade 8|Physical Education|07": 238,
-      "Grade 8|Physical Education|08": 236,
-      "Grade 8|Physical Education|09": 237,
-      "Grade 8|Physical Education|10": 237,
-      "Grade 8|Physical Education|11": 239,
-      "Grade 8|Physical Education|12": 238,
-      "Grade 8|Physical Education|13": 238,
-      "Grade 8|Physical Education|14": 239,
-      "Grade 8|Physical Education|15": 238,
+      "Grade 8|Physical Education|01": 522,
+      "Grade 8|Physical Education|02": 522,
+      "Grade 8|Physical Education|03": 522,
+      "Grade 8|Physical Education|04": 522,
+      "Grade 8|Physical Education|05": 523,
+      "Grade 8|Physical Education|06": 524,
+      "Grade 8|Physical Education|07": 524,
+      "Grade 8|Physical Education|08": 522,
+      "Grade 8|Physical Education|09": 523,
+      "Grade 8|Physical Education|10": 523,
+      "Grade 8|Physical Education|11": 525,
+      "Grade 8|Physical Education|12": 524,
+      "Grade 8|Physical Education|13": 524,
+      "Grade 8|Physical Education|14": 525,
+      "Grade 8|Physical Education|15": 524,
       "Grade 8|Visual and Performing Arts|01": 296,
       "Grade 8|Visual and Performing Arts|02": 296,
       "Grade 8|Visual and Performing Arts|03": 296,
@@ -7052,51 +9617,51 @@
       "Grade 8|English Language Development|13": 299,
       "Grade 8|English Language Development|14": 299,
       "Grade 8|English Language Development|15": 299,
-      "Grade 9|English Language Arts|01": 300,
-      "Grade 9|English Language Arts|02": 300,
-      "Grade 9|English Language Arts|03": 300,
-      "Grade 9|English Language Arts|04": 300,
-      "Grade 9|English Language Arts|05": 301,
-      "Grade 9|English Language Arts|06": 300,
-      "Grade 9|English Language Arts|07": 300,
-      "Grade 9|English Language Arts|08": 300,
-      "Grade 9|English Language Arts|09": 301,
-      "Grade 9|English Language Arts|10": 301,
-      "Grade 9|English Language Arts|11": 300,
-      "Grade 9|English Language Arts|12": 301,
-      "Grade 9|English Language Arts|13": 300,
-      "Grade 9|English Language Arts|14": 300,
-      "Grade 9|English Language Arts|15": 300,
-      "Grade 9|Mathematics|01": 302,
-      "Grade 9|Mathematics|02": 303,
-      "Grade 9|Mathematics|03": 302,
-      "Grade 9|Mathematics|04": 304,
-      "Grade 9|Mathematics|05": 305,
-      "Grade 9|Mathematics|06": 303,
-      "Grade 9|Mathematics|07": 306,
-      "Grade 9|Mathematics|08": 307,
-      "Grade 9|Mathematics|09": 308,
-      "Grade 9|Mathematics|10": 308,
-      "Grade 9|Mathematics|11": 309,
-      "Grade 9|Mathematics|12": 307,
-      "Grade 9|Mathematics|13": 303,
-      "Grade 9|Mathematics|14": 306,
-      "Grade 9|Mathematics|15": 308,
-      "Grade 9|Science|01": 310,
-      "Grade 9|Science|02": 311,
-      "Grade 9|Science|03": 312,
-      "Grade 9|Science|04": 312,
-      "Grade 9|Science|05": 313,
-      "Grade 9|Science|06": 314,
-      "Grade 9|Science|07": 314,
-      "Grade 9|Science|08": 310,
-      "Grade 9|Science|09": 313,
-      "Grade 9|Science|10": 315,
-      "Grade 9|Science|11": 316,
-      "Grade 9|Science|12": 316,
-      "Grade 9|Science|13": 314,
-      "Grade 9|Science|14": 314,
-      "Grade 9|Science|15": 315,
+      "Grade 9|English Language Arts|01": 546,
+      "Grade 9|English Language Arts|02": 546,
+      "Grade 9|English Language Arts|03": 546,
+      "Grade 9|English Language Arts|04": 546,
+      "Grade 9|English Language Arts|05": 547,
+      "Grade 9|English Language Arts|06": 546,
+      "Grade 9|English Language Arts|07": 546,
+      "Grade 9|English Language Arts|08": 546,
+      "Grade 9|English Language Arts|09": 547,
+      "Grade 9|English Language Arts|10": 547,
+      "Grade 9|English Language Arts|11": 546,
+      "Grade 9|English Language Arts|12": 547,
+      "Grade 9|English Language Arts|13": 546,
+      "Grade 9|English Language Arts|14": 546,
+      "Grade 9|English Language Arts|15": 546,
+      "Grade 9|Mathematics|01": 548,
+      "Grade 9|Mathematics|02": 549,
+      "Grade 9|Mathematics|03": 548,
+      "Grade 9|Mathematics|04": 550,
+      "Grade 9|Mathematics|05": 551,
+      "Grade 9|Mathematics|06": 549,
+      "Grade 9|Mathematics|07": 552,
+      "Grade 9|Mathematics|08": 553,
+      "Grade 9|Mathematics|09": 554,
+      "Grade 9|Mathematics|10": 554,
+      "Grade 9|Mathematics|11": 555,
+      "Grade 9|Mathematics|12": 553,
+      "Grade 9|Mathematics|13": 549,
+      "Grade 9|Mathematics|14": 552,
+      "Grade 9|Mathematics|15": 554,
+      "Grade 9|Science|01": 556,
+      "Grade 9|Science|02": 557,
+      "Grade 9|Science|03": 558,
+      "Grade 9|Science|04": 558,
+      "Grade 9|Science|05": 559,
+      "Grade 9|Science|06": 560,
+      "Grade 9|Science|07": 560,
+      "Grade 9|Science|08": 556,
+      "Grade 9|Science|09": 559,
+      "Grade 9|Science|10": 561,
+      "Grade 9|Science|11": 562,
+      "Grade 9|Science|12": 562,
+      "Grade 9|Science|13": 560,
+      "Grade 9|Science|14": 560,
+      "Grade 9|Science|15": 561,
       "Grade 9|History/Social Studies|01": 317,
       "Grade 9|History/Social Studies|02": 318,
       "Grade 9|History/Social Studies|03": 317,
@@ -7127,21 +9692,21 @@
       "Grade 9|Computers & Technology|13": 330,
       "Grade 9|Computers & Technology|14": 332,
       "Grade 9|Computers & Technology|15": 328,
-      "Grade 9|Physical Education|01": 334,
-      "Grade 9|Physical Education|02": 334,
-      "Grade 9|Physical Education|03": 334,
-      "Grade 9|Physical Education|04": 334,
-      "Grade 9|Physical Education|05": 335,
-      "Grade 9|Physical Education|06": 334,
-      "Grade 9|Physical Education|07": 334,
-      "Grade 9|Physical Education|08": 334,
-      "Grade 9|Physical Education|09": 335,
-      "Grade 9|Physical Education|10": 335,
-      "Grade 9|Physical Education|11": 336,
-      "Grade 9|Physical Education|12": 334,
-      "Grade 9|Physical Education|13": 334,
-      "Grade 9|Physical Education|14": 336,
-      "Grade 9|Physical Education|15": 334,
+      "Grade 9|Physical Education|01": 563,
+      "Grade 9|Physical Education|02": 563,
+      "Grade 9|Physical Education|03": 563,
+      "Grade 9|Physical Education|04": 563,
+      "Grade 9|Physical Education|05": 564,
+      "Grade 9|Physical Education|06": 563,
+      "Grade 9|Physical Education|07": 563,
+      "Grade 9|Physical Education|08": 563,
+      "Grade 9|Physical Education|09": 564,
+      "Grade 9|Physical Education|10": 564,
+      "Grade 9|Physical Education|11": 565,
+      "Grade 9|Physical Education|12": 563,
+      "Grade 9|Physical Education|13": 563,
+      "Grade 9|Physical Education|14": 565,
+      "Grade 9|Physical Education|15": 563,
       "Grade 9|Visual and Performing Arts|01": 337,
       "Grade 9|Visual and Performing Arts|02": 337,
       "Grade 9|Visual and Performing Arts|03": 337,
@@ -7202,51 +9767,51 @@
       "Grade 9|English Language Development|13": 340,
       "Grade 9|English Language Development|14": 340,
       "Grade 9|English Language Development|15": 340,
-      "Grade 10|English Language Arts|01": 341,
-      "Grade 10|English Language Arts|02": 341,
-      "Grade 10|English Language Arts|03": 341,
-      "Grade 10|English Language Arts|04": 341,
-      "Grade 10|English Language Arts|05": 342,
-      "Grade 10|English Language Arts|06": 341,
-      "Grade 10|English Language Arts|07": 341,
-      "Grade 10|English Language Arts|08": 341,
-      "Grade 10|English Language Arts|09": 342,
-      "Grade 10|English Language Arts|10": 342,
-      "Grade 10|English Language Arts|11": 341,
-      "Grade 10|English Language Arts|12": 342,
-      "Grade 10|English Language Arts|13": 341,
-      "Grade 10|English Language Arts|14": 341,
-      "Grade 10|English Language Arts|15": 341,
-      "Grade 10|Mathematics|01": 343,
-      "Grade 10|Mathematics|02": 344,
-      "Grade 10|Mathematics|03": 343,
-      "Grade 10|Mathematics|04": 345,
-      "Grade 10|Mathematics|05": 346,
-      "Grade 10|Mathematics|06": 344,
-      "Grade 10|Mathematics|07": 347,
-      "Grade 10|Mathematics|08": 348,
-      "Grade 10|Mathematics|09": 349,
-      "Grade 10|Mathematics|10": 349,
-      "Grade 10|Mathematics|11": 350,
-      "Grade 10|Mathematics|12": 348,
-      "Grade 10|Mathematics|13": 344,
-      "Grade 10|Mathematics|14": 347,
-      "Grade 10|Mathematics|15": 349,
-      "Grade 10|Science|01": 310,
-      "Grade 10|Science|02": 311,
-      "Grade 10|Science|03": 312,
-      "Grade 10|Science|04": 312,
-      "Grade 10|Science|05": 313,
-      "Grade 10|Science|06": 314,
-      "Grade 10|Science|07": 314,
-      "Grade 10|Science|08": 310,
-      "Grade 10|Science|09": 313,
-      "Grade 10|Science|10": 315,
-      "Grade 10|Science|11": 316,
-      "Grade 10|Science|12": 316,
-      "Grade 10|Science|13": 314,
-      "Grade 10|Science|14": 314,
-      "Grade 10|Science|15": 315,
+      "Grade 10|English Language Arts|01": 566,
+      "Grade 10|English Language Arts|02": 566,
+      "Grade 10|English Language Arts|03": 566,
+      "Grade 10|English Language Arts|04": 566,
+      "Grade 10|English Language Arts|05": 567,
+      "Grade 10|English Language Arts|06": 566,
+      "Grade 10|English Language Arts|07": 566,
+      "Grade 10|English Language Arts|08": 566,
+      "Grade 10|English Language Arts|09": 567,
+      "Grade 10|English Language Arts|10": 567,
+      "Grade 10|English Language Arts|11": 566,
+      "Grade 10|English Language Arts|12": 567,
+      "Grade 10|English Language Arts|13": 566,
+      "Grade 10|English Language Arts|14": 566,
+      "Grade 10|English Language Arts|15": 566,
+      "Grade 10|Mathematics|01": 568,
+      "Grade 10|Mathematics|02": 569,
+      "Grade 10|Mathematics|03": 568,
+      "Grade 10|Mathematics|04": 570,
+      "Grade 10|Mathematics|05": 571,
+      "Grade 10|Mathematics|06": 569,
+      "Grade 10|Mathematics|07": 572,
+      "Grade 10|Mathematics|08": 573,
+      "Grade 10|Mathematics|09": 574,
+      "Grade 10|Mathematics|10": 574,
+      "Grade 10|Mathematics|11": 575,
+      "Grade 10|Mathematics|12": 573,
+      "Grade 10|Mathematics|13": 569,
+      "Grade 10|Mathematics|14": 572,
+      "Grade 10|Mathematics|15": 574,
+      "Grade 10|Science|01": 556,
+      "Grade 10|Science|02": 557,
+      "Grade 10|Science|03": 558,
+      "Grade 10|Science|04": 558,
+      "Grade 10|Science|05": 559,
+      "Grade 10|Science|06": 560,
+      "Grade 10|Science|07": 560,
+      "Grade 10|Science|08": 556,
+      "Grade 10|Science|09": 559,
+      "Grade 10|Science|10": 561,
+      "Grade 10|Science|11": 562,
+      "Grade 10|Science|12": 562,
+      "Grade 10|Science|13": 560,
+      "Grade 10|Science|14": 560,
+      "Grade 10|Science|15": 561,
       "Grade 10|History/Social Studies|01": 317,
       "Grade 10|History/Social Studies|02": 318,
       "Grade 10|History/Social Studies|03": 317,
@@ -7277,21 +9842,21 @@
       "Grade 10|Computers & Technology|13": 361,
       "Grade 10|Computers & Technology|14": 363,
       "Grade 10|Computers & Technology|15": 359,
-      "Grade 10|Physical Education|01": 334,
-      "Grade 10|Physical Education|02": 334,
-      "Grade 10|Physical Education|03": 334,
-      "Grade 10|Physical Education|04": 334,
-      "Grade 10|Physical Education|05": 335,
-      "Grade 10|Physical Education|06": 334,
-      "Grade 10|Physical Education|07": 334,
-      "Grade 10|Physical Education|08": 334,
-      "Grade 10|Physical Education|09": 335,
-      "Grade 10|Physical Education|10": 335,
-      "Grade 10|Physical Education|11": 336,
-      "Grade 10|Physical Education|12": 334,
-      "Grade 10|Physical Education|13": 334,
-      "Grade 10|Physical Education|14": 336,
-      "Grade 10|Physical Education|15": 334,
+      "Grade 10|Physical Education|01": 563,
+      "Grade 10|Physical Education|02": 563,
+      "Grade 10|Physical Education|03": 563,
+      "Grade 10|Physical Education|04": 563,
+      "Grade 10|Physical Education|05": 564,
+      "Grade 10|Physical Education|06": 563,
+      "Grade 10|Physical Education|07": 563,
+      "Grade 10|Physical Education|08": 563,
+      "Grade 10|Physical Education|09": 564,
+      "Grade 10|Physical Education|10": 564,
+      "Grade 10|Physical Education|11": 565,
+      "Grade 10|Physical Education|12": 563,
+      "Grade 10|Physical Education|13": 563,
+      "Grade 10|Physical Education|14": 565,
+      "Grade 10|Physical Education|15": 563,
       "Grade 10|Visual and Performing Arts|01": 365,
       "Grade 10|Visual and Performing Arts|02": 365,
       "Grade 10|Visual and Performing Arts|03": 365,
@@ -7352,51 +9917,51 @@
       "Grade 10|English Language Development|13": 368,
       "Grade 10|English Language Development|14": 368,
       "Grade 10|English Language Development|15": 368,
-      "Grade 11|English Language Arts|01": 369,
-      "Grade 11|English Language Arts|02": 369,
-      "Grade 11|English Language Arts|03": 369,
-      "Grade 11|English Language Arts|04": 369,
-      "Grade 11|English Language Arts|05": 370,
-      "Grade 11|English Language Arts|06": 369,
-      "Grade 11|English Language Arts|07": 369,
-      "Grade 11|English Language Arts|08": 369,
-      "Grade 11|English Language Arts|09": 370,
-      "Grade 11|English Language Arts|10": 370,
-      "Grade 11|English Language Arts|11": 369,
-      "Grade 11|English Language Arts|12": 370,
-      "Grade 11|English Language Arts|13": 369,
-      "Grade 11|English Language Arts|14": 369,
-      "Grade 11|English Language Arts|15": 369,
-      "Grade 11|Mathematics|01": 371,
-      "Grade 11|Mathematics|02": 372,
-      "Grade 11|Mathematics|03": 371,
-      "Grade 11|Mathematics|04": 373,
-      "Grade 11|Mathematics|05": 374,
-      "Grade 11|Mathematics|06": 372,
-      "Grade 11|Mathematics|07": 375,
-      "Grade 11|Mathematics|08": 376,
-      "Grade 11|Mathematics|09": 377,
-      "Grade 11|Mathematics|10": 377,
-      "Grade 11|Mathematics|11": 378,
-      "Grade 11|Mathematics|12": 376,
-      "Grade 11|Mathematics|13": 372,
-      "Grade 11|Mathematics|14": 375,
-      "Grade 11|Mathematics|15": 377,
-      "Grade 11|Science|01": 310,
-      "Grade 11|Science|02": 311,
-      "Grade 11|Science|03": 312,
-      "Grade 11|Science|04": 312,
-      "Grade 11|Science|05": 313,
-      "Grade 11|Science|06": 314,
-      "Grade 11|Science|07": 314,
-      "Grade 11|Science|08": 310,
-      "Grade 11|Science|09": 313,
-      "Grade 11|Science|10": 315,
-      "Grade 11|Science|11": 316,
-      "Grade 11|Science|12": 316,
-      "Grade 11|Science|13": 314,
-      "Grade 11|Science|14": 314,
-      "Grade 11|Science|15": 315,
+      "Grade 11|English Language Arts|01": 576,
+      "Grade 11|English Language Arts|02": 576,
+      "Grade 11|English Language Arts|03": 576,
+      "Grade 11|English Language Arts|04": 576,
+      "Grade 11|English Language Arts|05": 577,
+      "Grade 11|English Language Arts|06": 576,
+      "Grade 11|English Language Arts|07": 576,
+      "Grade 11|English Language Arts|08": 576,
+      "Grade 11|English Language Arts|09": 577,
+      "Grade 11|English Language Arts|10": 577,
+      "Grade 11|English Language Arts|11": 576,
+      "Grade 11|English Language Arts|12": 577,
+      "Grade 11|English Language Arts|13": 576,
+      "Grade 11|English Language Arts|14": 576,
+      "Grade 11|English Language Arts|15": 576,
+      "Grade 11|Mathematics|01": 578,
+      "Grade 11|Mathematics|02": 579,
+      "Grade 11|Mathematics|03": 578,
+      "Grade 11|Mathematics|04": 580,
+      "Grade 11|Mathematics|05": 581,
+      "Grade 11|Mathematics|06": 579,
+      "Grade 11|Mathematics|07": 582,
+      "Grade 11|Mathematics|08": 583,
+      "Grade 11|Mathematics|09": 584,
+      "Grade 11|Mathematics|10": 584,
+      "Grade 11|Mathematics|11": 585,
+      "Grade 11|Mathematics|12": 583,
+      "Grade 11|Mathematics|13": 579,
+      "Grade 11|Mathematics|14": 582,
+      "Grade 11|Mathematics|15": 584,
+      "Grade 11|Science|01": 556,
+      "Grade 11|Science|02": 557,
+      "Grade 11|Science|03": 558,
+      "Grade 11|Science|04": 558,
+      "Grade 11|Science|05": 559,
+      "Grade 11|Science|06": 560,
+      "Grade 11|Science|07": 560,
+      "Grade 11|Science|08": 556,
+      "Grade 11|Science|09": 559,
+      "Grade 11|Science|10": 561,
+      "Grade 11|Science|11": 562,
+      "Grade 11|Science|12": 562,
+      "Grade 11|Science|13": 560,
+      "Grade 11|Science|14": 560,
+      "Grade 11|Science|15": 561,
       "Grade 11|History/Social Studies|01": 317,
       "Grade 11|History/Social Studies|02": 318,
       "Grade 11|History/Social Studies|03": 317,
@@ -7427,21 +9992,21 @@
       "Grade 11|Computers & Technology|13": 389,
       "Grade 11|Computers & Technology|14": 391,
       "Grade 11|Computers & Technology|15": 387,
-      "Grade 11|Physical Education|01": 334,
-      "Grade 11|Physical Education|02": 334,
-      "Grade 11|Physical Education|03": 334,
-      "Grade 11|Physical Education|04": 334,
-      "Grade 11|Physical Education|05": 335,
-      "Grade 11|Physical Education|06": 334,
-      "Grade 11|Physical Education|07": 334,
-      "Grade 11|Physical Education|08": 334,
-      "Grade 11|Physical Education|09": 335,
-      "Grade 11|Physical Education|10": 335,
-      "Grade 11|Physical Education|11": 336,
-      "Grade 11|Physical Education|12": 334,
-      "Grade 11|Physical Education|13": 334,
-      "Grade 11|Physical Education|14": 336,
-      "Grade 11|Physical Education|15": 334,
+      "Grade 11|Physical Education|01": 563,
+      "Grade 11|Physical Education|02": 563,
+      "Grade 11|Physical Education|03": 563,
+      "Grade 11|Physical Education|04": 563,
+      "Grade 11|Physical Education|05": 564,
+      "Grade 11|Physical Education|06": 563,
+      "Grade 11|Physical Education|07": 563,
+      "Grade 11|Physical Education|08": 563,
+      "Grade 11|Physical Education|09": 564,
+      "Grade 11|Physical Education|10": 564,
+      "Grade 11|Physical Education|11": 565,
+      "Grade 11|Physical Education|12": 563,
+      "Grade 11|Physical Education|13": 563,
+      "Grade 11|Physical Education|14": 565,
+      "Grade 11|Physical Education|15": 563,
       "Grade 11|Visual and Performing Arts|01": 393,
       "Grade 11|Visual and Performing Arts|02": 393,
       "Grade 11|Visual and Performing Arts|03": 393,
@@ -7502,51 +10067,51 @@
       "Grade 11|English Language Development|13": 396,
       "Grade 11|English Language Development|14": 396,
       "Grade 11|English Language Development|15": 396,
-      "Grade 12|English Language Arts|01": 397,
-      "Grade 12|English Language Arts|02": 397,
-      "Grade 12|English Language Arts|03": 397,
-      "Grade 12|English Language Arts|04": 397,
-      "Grade 12|English Language Arts|05": 398,
-      "Grade 12|English Language Arts|06": 397,
-      "Grade 12|English Language Arts|07": 397,
-      "Grade 12|English Language Arts|08": 397,
-      "Grade 12|English Language Arts|09": 398,
-      "Grade 12|English Language Arts|10": 398,
-      "Grade 12|English Language Arts|11": 397,
-      "Grade 12|English Language Arts|12": 398,
-      "Grade 12|English Language Arts|13": 397,
-      "Grade 12|English Language Arts|14": 397,
-      "Grade 12|English Language Arts|15": 397,
-      "Grade 12|Mathematics|01": 399,
-      "Grade 12|Mathematics|02": 400,
-      "Grade 12|Mathematics|03": 399,
-      "Grade 12|Mathematics|04": 401,
-      "Grade 12|Mathematics|05": 402,
-      "Grade 12|Mathematics|06": 400,
-      "Grade 12|Mathematics|07": 403,
-      "Grade 12|Mathematics|08": 404,
-      "Grade 12|Mathematics|09": 405,
-      "Grade 12|Mathematics|10": 405,
-      "Grade 12|Mathematics|11": 406,
-      "Grade 12|Mathematics|12": 404,
-      "Grade 12|Mathematics|13": 400,
-      "Grade 12|Mathematics|14": 403,
-      "Grade 12|Mathematics|15": 405,
-      "Grade 12|Science|01": 310,
-      "Grade 12|Science|02": 311,
-      "Grade 12|Science|03": 312,
-      "Grade 12|Science|04": 312,
-      "Grade 12|Science|05": 313,
-      "Grade 12|Science|06": 314,
-      "Grade 12|Science|07": 314,
-      "Grade 12|Science|08": 310,
-      "Grade 12|Science|09": 313,
-      "Grade 12|Science|10": 315,
-      "Grade 12|Science|11": 316,
-      "Grade 12|Science|12": 316,
-      "Grade 12|Science|13": 314,
-      "Grade 12|Science|14": 314,
-      "Grade 12|Science|15": 315,
+      "Grade 12|English Language Arts|01": 586,
+      "Grade 12|English Language Arts|02": 586,
+      "Grade 12|English Language Arts|03": 586,
+      "Grade 12|English Language Arts|04": 586,
+      "Grade 12|English Language Arts|05": 587,
+      "Grade 12|English Language Arts|06": 586,
+      "Grade 12|English Language Arts|07": 586,
+      "Grade 12|English Language Arts|08": 586,
+      "Grade 12|English Language Arts|09": 587,
+      "Grade 12|English Language Arts|10": 587,
+      "Grade 12|English Language Arts|11": 586,
+      "Grade 12|English Language Arts|12": 587,
+      "Grade 12|English Language Arts|13": 586,
+      "Grade 12|English Language Arts|14": 586,
+      "Grade 12|English Language Arts|15": 586,
+      "Grade 12|Mathematics|01": 588,
+      "Grade 12|Mathematics|02": 589,
+      "Grade 12|Mathematics|03": 588,
+      "Grade 12|Mathematics|04": 590,
+      "Grade 12|Mathematics|05": 591,
+      "Grade 12|Mathematics|06": 589,
+      "Grade 12|Mathematics|07": 592,
+      "Grade 12|Mathematics|08": 593,
+      "Grade 12|Mathematics|09": 594,
+      "Grade 12|Mathematics|10": 594,
+      "Grade 12|Mathematics|11": 595,
+      "Grade 12|Mathematics|12": 593,
+      "Grade 12|Mathematics|13": 589,
+      "Grade 12|Mathematics|14": 592,
+      "Grade 12|Mathematics|15": 594,
+      "Grade 12|Science|01": 556,
+      "Grade 12|Science|02": 557,
+      "Grade 12|Science|03": 558,
+      "Grade 12|Science|04": 558,
+      "Grade 12|Science|05": 559,
+      "Grade 12|Science|06": 560,
+      "Grade 12|Science|07": 560,
+      "Grade 12|Science|08": 556,
+      "Grade 12|Science|09": 559,
+      "Grade 12|Science|10": 561,
+      "Grade 12|Science|11": 562,
+      "Grade 12|Science|12": 562,
+      "Grade 12|Science|13": 560,
+      "Grade 12|Science|14": 560,
+      "Grade 12|Science|15": 561,
       "Grade 12|History/Social Studies|01": 317,
       "Grade 12|History/Social Studies|02": 318,
       "Grade 12|History/Social Studies|03": 317,
@@ -7577,21 +10142,21 @@
       "Grade 12|Computers & Technology|13": 417,
       "Grade 12|Computers & Technology|14": 419,
       "Grade 12|Computers & Technology|15": 415,
-      "Grade 12|Physical Education|01": 334,
-      "Grade 12|Physical Education|02": 334,
-      "Grade 12|Physical Education|03": 334,
-      "Grade 12|Physical Education|04": 334,
-      "Grade 12|Physical Education|05": 335,
-      "Grade 12|Physical Education|06": 334,
-      "Grade 12|Physical Education|07": 334,
-      "Grade 12|Physical Education|08": 334,
-      "Grade 12|Physical Education|09": 335,
-      "Grade 12|Physical Education|10": 335,
-      "Grade 12|Physical Education|11": 336,
-      "Grade 12|Physical Education|12": 334,
-      "Grade 12|Physical Education|13": 334,
-      "Grade 12|Physical Education|14": 336,
-      "Grade 12|Physical Education|15": 334,
+      "Grade 12|Physical Education|01": 563,
+      "Grade 12|Physical Education|02": 563,
+      "Grade 12|Physical Education|03": 563,
+      "Grade 12|Physical Education|04": 563,
+      "Grade 12|Physical Education|05": 564,
+      "Grade 12|Physical Education|06": 563,
+      "Grade 12|Physical Education|07": 563,
+      "Grade 12|Physical Education|08": 563,
+      "Grade 12|Physical Education|09": 564,
+      "Grade 12|Physical Education|10": 564,
+      "Grade 12|Physical Education|11": 565,
+      "Grade 12|Physical Education|12": 563,
+      "Grade 12|Physical Education|13": 563,
+      "Grade 12|Physical Education|14": 565,
+      "Grade 12|Physical Education|15": 563,
       "Grade 12|Visual and Performing Arts|01": 421,
       "Grade 12|Visual and Performing Arts|02": 421,
       "Grade 12|Visual and Performing Arts|03": 421,
@@ -7652,6 +10217,264 @@
       "Grade 12|English Language Development|13": 424,
       "Grade 12|English Language Development|14": 424,
       "Grade 12|English Language Development|15": 424
+    }
+  },
+  "stateReferences": {
+    "AK": {
+      "label": "Alaska • official standards resource",
+      "url": "https://education.alaska.gov/standards",
+      "kind": "standards"
+    },
+    "AL": {
+      "label": "Alabama • official standards resource",
+      "url": "https://www.alabamaachieves.org/acad-stand/",
+      "kind": "standards"
+    },
+    "AR": {
+      "label": "Arkansas • official standards resource",
+      "url": "https://dese.ade.arkansas.gov/Offices/learning-services/curriculum-support/arkansas-academic-standards",
+      "kind": "standards"
+    },
+    "AZ": {
+      "label": "Arizona • official standards resource",
+      "url": "https://www.azed.gov/k-12-academic-standards",
+      "kind": "standards"
+    },
+    "CA": {
+      "label": "California • official standards resource",
+      "url": "https://www2.cde.ca.gov/cacs",
+      "kind": "standards"
+    },
+    "CO": {
+      "label": "Colorado • official standards resource",
+      "url": "https://ed.cde.state.co.us/standardsandinstruction/standards",
+      "kind": "standards"
+    },
+    "CT": {
+      "label": "Connecticut • official standards resource",
+      "url": "https://portal.ct.gov/SDE/Academic-Office/CT-Learning-Hub/K-12-Model-Curricula-Hub/Educational-Standards-for-Curricula-Alignment",
+      "kind": "standards"
+    },
+    "DC": {
+      "label": "District of Columbia • official standards resource",
+      "url": "https://osse.dc.gov/service/district-columbia-standards-learning-0",
+      "kind": "standards"
+    },
+    "DE": {
+      "label": "Delaware • official standards resource",
+      "url": "https://education.delaware.gov/?page_id=15145",
+      "kind": "standards"
+    },
+    "FL": {
+      "label": "Florida • official standards resource",
+      "url": "https://www.fldoe.org/academics/standards/subject-areas/index.stml",
+      "kind": "standards"
+    },
+    "GA": {
+      "label": "Georgia • official standards resource",
+      "url": "https://gadoe.org/learning/standards/",
+      "kind": "standards"
+    },
+    "HI": {
+      "label": "Hawaii • official standards resource",
+      "url": "https://hawaiipublicschools.org/academics/subject-matter-standards/",
+      "kind": "standards"
+    },
+    "IA": {
+      "label": "Iowa • official standards resource",
+      "url": "https://educate.iowa.gov/pk-12/standards/academics",
+      "kind": "standards"
+    },
+    "ID": {
+      "label": "Idaho • official standards resource",
+      "url": "https://www.sde.idaho.gov/about-us/departments/content-and-curriculum/idaho-content-standards/",
+      "kind": "standards"
+    },
+    "IL": {
+      "label": "Illinois • official standards resource",
+      "url": "https://www.isbe.net/Pages/Standards-Courses.aspx",
+      "kind": "standards"
+    },
+    "IN": {
+      "label": "Indiana • official standards resource",
+      "url": "https://www.in.gov/doe/students/indiana-academic-standards/",
+      "kind": "standards"
+    },
+    "KS": {
+      "label": "Kansas • official standards resource",
+      "url": "https://www.ksde.gov/student-success/standards",
+      "kind": "standards"
+    },
+    "KY": {
+      "label": "Kentucky • official standards resource",
+      "url": "https://www.education.ky.gov/curriculum/Pages/default.aspx",
+      "kind": "standards"
+    },
+    "LA": {
+      "label": "Louisiana • official standards resource",
+      "url": "https://doe.louisiana.gov/school-system-leaders/academic-strategy/louisiana-student-standards",
+      "kind": "standards"
+    },
+    "MA": {
+      "label": "Massachusetts • official standards resource",
+      "url": "https://www.doe.mass.edu/frameworks/default.html",
+      "kind": "standards"
+    },
+    "MD": {
+      "label": "Maryland • official standards resource",
+      "url": "https://msde.maryland.gov/academics/subjects",
+      "kind": "standards"
+    },
+    "ME": {
+      "label": "Maine • official standards resource",
+      "url": "https://www.maine.gov/doe/learning/diplomas/MaineLearningResults",
+      "kind": "standards"
+    },
+    "MI": {
+      "label": "Michigan • official standards resource",
+      "url": "https://www.michigan.gov/mde/services/academic-standards",
+      "kind": "standards"
+    },
+    "MN": {
+      "label": "Minnesota • official standards resource",
+      "url": "https://education.mn.gov/MDE/fam/stds",
+      "kind": "standards"
+    },
+    "MO": {
+      "label": "Missouri • official standards resource",
+      "url": "https://dese.mo.gov/college-career-readiness/curriculum/missouri-learning-standards",
+      "kind": "standards"
+    },
+    "MS": {
+      "label": "Mississippi • official standards resource",
+      "url": "https://mdek12.org/academiceducation/mississipp-college-and-career-readiness-standards/",
+      "kind": "standards"
+    },
+    "MT": {
+      "label": "Montana • official standards resource",
+      "url": "https://opi.mt.gov/Academic-Outcomes/Content-Standards/",
+      "kind": "standards"
+    },
+    "NC": {
+      "label": "North Carolina • official standards resource",
+      "url": "https://www.dpi.nc.gov/districts-schools/classroom-resources/office-teaching-and-learning/standard-course-study",
+      "kind": "standards"
+    },
+    "ND": {
+      "label": "North Dakota • official standards resource",
+      "url": "https://www.nd.gov/dpi/districtsschools/north-dakota-education-content-standards",
+      "kind": "standards"
+    },
+    "NE": {
+      "label": "Nebraska • official standards resource",
+      "url": "https://www.education.ne.gov/contentareastandards/",
+      "kind": "standards"
+    },
+    "NH": {
+      "label": "New Hampshire education agency contacts",
+      "url": "https://www.ed.gov/about/contact-us/state-contacts/nh",
+      "kind": "agency"
+    },
+    "NJ": {
+      "label": "New Jersey • official standards resource",
+      "url": "https://nj.gov/education/standards/",
+      "kind": "standards"
+    },
+    "NM": {
+      "label": "New Mexico • official standards resource",
+      "url": "https://web.ped.nm.gov/bureaus/instructional-materials/new-mexico-adopted-content-standards/",
+      "kind": "standards"
+    },
+    "NV": {
+      "label": "Nevada • official standards resource",
+      "url": "https://doe.nv.gov/offices/office-of-teaching-and-learning/",
+      "kind": "standards"
+    },
+    "NY": {
+      "label": "New York • official standards resource",
+      "url": "https://www.nysed.gov/standards-instruction/nys-p-12-learning-standards-content-area",
+      "kind": "standards"
+    },
+    "OH": {
+      "label": "Ohio • official standards resource",
+      "url": "https://education.ohio.gov/Topics/Learning-in-Ohio/OLS-Graphic-Sections/Learning-Standards",
+      "kind": "standards"
+    },
+    "OK": {
+      "label": "Oklahoma • official standards resource",
+      "url": "https://oklahoma.gov/education/services/standards-learning/oklahoma-academic-standards.html",
+      "kind": "standards"
+    },
+    "OR": {
+      "label": "Oregon • official standards resource",
+      "url": "https://www.oregon.gov/ode/educator-resources/standards/Pages/default.aspx",
+      "kind": "standards"
+    },
+    "PA": {
+      "label": "Pennsylvania • official standards resource",
+      "url": "https://www.pa.gov/agencies/stateboard/resources/regulations--policy/state-academic-standards",
+      "kind": "standards"
+    },
+    "RI": {
+      "label": "Rhode Island • official standards resource",
+      "url": "https://ride.ri.gov/instruction-assessment/content-standards",
+      "kind": "standards"
+    },
+    "SC": {
+      "label": "South Carolina • official standards resource",
+      "url": "https://www.ed.sc.gov/instruction/standards/",
+      "kind": "standards"
+    },
+    "SD": {
+      "label": "South Dakota • official standards resource",
+      "url": "https://doe.sd.gov/ContentStandards/",
+      "kind": "standards"
+    },
+    "TN": {
+      "label": "Tennessee • official standards resource",
+      "url": "https://www.tn.gov/education/districts/academic-standards.htmlrds.html",
+      "kind": "standards"
+    },
+    "TX": {
+      "label": "Texas TEKS • official standards",
+      "url": "https://tea.texas.gov/curriculum-and-instruction/texas-essential-knowledge-and-skills-teks",
+      "kind": "standards"
+    },
+    "UT": {
+      "label": "Utah • official standards resource",
+      "url": "https://schools.utah.gov/curr/utahcorestandards",
+      "kind": "standards"
+    },
+    "VA": {
+      "label": "Virginia • official standards resource",
+      "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/standards-of-learning",
+      "kind": "standards"
+    },
+    "VT": {
+      "label": "Vermont • official standards resource",
+      "url": "https://education.vermont.gov/learning/content-areas",
+      "kind": "standards"
+    },
+    "WA": {
+      "label": "Washington • official standards resource",
+      "url": "https://ospi.k12.wa.us/student-success/learning-standards-instructional-materials",
+      "kind": "standards"
+    },
+    "WI": {
+      "label": "Wisconsin • official standards resource",
+      "url": "https://dpi.wi.gov/standards",
+      "kind": "standards",
+      "fallback": "https://www.ed.gov/about/contact-us/state-contacts/wi"
+    },
+    "WV": {
+      "label": "West Virginia • official standards resource",
+      "url": "https://wvde.us/academics/content-standards-policies",
+      "kind": "standards"
+    },
+    "WY": {
+      "label": "Wyoming • official standards resource",
+      "url": "https://edu.wyoming.gov/transparency/content-performance-standards/",
+      "kind": "standards"
     }
   }
 }
